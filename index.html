@@ -3,305 +3,508 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PwnStay — Focus &amp; Study Hub for Windows</title>
-  <meta name="description" content="PwnStay is an all-in-one Focus Lock, Student Study Hub, Local Drive Explorer, Digital Notes, YouTube Study Manager, and Cloud Backup desktop software for Windows." />
+  <title>PwnStay — The All-in-One Focus Lock, Study Hub &amp; Local Drive Explorer</title>
+  <meta name="description" content="PwnStay is a high-performance Windows and Android study ecosystem featuring strict Focus Lock Kiosks, 3D Hydration Tracking, physical drive management, ad-free YouTube study playlists, and exportable analytics." />
   <link rel="icon" type="image/png" href="./assets/pwnstay_logo.png" />
   <link rel="shortcut icon" href="./assets/pwnstay.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div class="bg-ambient"></div>
+  <div class="grid-overlay"></div>
 
-  <!-- Navigation -->
+  <!-- Navigation Bar -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
+        <div class="brand-icon-wrap">
+          <img src="./assets/pwnstay_logo.png" alt="PwnStay Brand Logo" />
+        </div>
         <span>Pwn<span class="accent">Stay</span></span>
       </a>
+
       <nav class="nav-links">
         <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
         <a href="#pricing">Pricing</a>
-        <a href="#policies">Policies</a>
+        <a href="#policies">Legal &amp; Policies</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
-        <a href="refund.html">Refund</a>
+        <a href="refund.html">Refunds</a>
       </nav>
-      <a href="#pricing" class="nav-cta">Get PwnStay Pro</a>
+
+      <div class="nav-cta-group">
+        <button class="btn-nav-store trigger-coming-soon" data-platform="Store" type="button">
+          <span>Get App</span>
+        </button>
+        <a href="#pricing" class="btn-nav-pro">Get Pro</a>
+      </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
   <main id="top">
+    <!-- Hero Section -->
     <section class="hero">
       <div class="container">
-        <div class="logo-stage">
-          <div class="logo-ring"></div>
-          <div class="logo-card">
-            <img src="./assets/pwnstay_logo.png" alt="PwnStay App Icon" />
-          </div>
+        <div class="hero-pill-badge">
+          <span class="pulse-dot"></span>
+          <span>Official App &amp; Software Release &bull; v1.0.0</span>
         </div>
 
-        <div class="badge">Windows Desktop Software &bull; v1.0.0</div>
-        <h1>Your Distraction-Free <span class="gradient-text">Focus &amp; Study Hub</span></h1>
+        <h1>
+          Master Your Focus. <br />
+          <span class="gradient-text">Eliminate Digital Distractions.</span>
+        </h1>
+
         <p class="subtitle">
-          PwnStay combines a strict Focus Lock Kiosk, unified File Explorer, YouTube Study Player,
-          Digital Notes with PDF export, Deep Study Analytics, and Google Drive Cloud Sync in one fast Windows app.
+          PwnStay combines an impenetrable Focus Lock Kiosk, native Windows drive explorer (C:, D:, E:), 
+          3D study hydration tracking, ad-free YouTube study playlists, and deep PDF progress reports in one local-first workstation.
         </p>
 
-        <div class="hero-actions">
-          <a href="#pricing" class="btn-primary">Explore Plans &amp; Pro</a>
-          <a href="#features" class="btn-secondary">See All Features</a>
+        <!-- Official Store Badges (Google Play & Microsoft Store) -->
+        <div class="store-badges-wrap">
+          <!-- Google Play Button -->
+          <button class="store-badge-btn trigger-coming-soon" data-platform="Google Play Store" type="button">
+            <svg class="store-icon-svg" viewBox="0 0 512 512">
+              <path fill="#4285F4" d="M32.5 7.8C25.8 15 22 26 22 40.5v431c0 14.5 3.8 25.5 10.5 32.7l3.8 3.8 241-241v-6l-241-241-3.8 3.8z"/>
+              <path fill="#FBBC04" d="M366.8 322.2l-89.5-89.5v-6l89.5-89.5 2.1 1.2 106.1 60.3c30.3 17.2 30.3 45.4 0 62.6l-106.1 60.3-2.1 1.2z"/>
+              <path fill="#EA4335" d="M277.3 226.7L32.5 504.2c9.9 10.5 26.2 11.8 45 1.2l200.8-114-1-64.7z"/>
+              <path fill="#34A853" d="M277.3 226.7l-200.8-114C57.7 102 41.4 103.3 31.5 113.8L277.3 226.7z"/>
+            </svg>
+            <div class="badge-texts">
+              <span class="badge-small">GET IT ON</span>
+              <span class="badge-title">Google Play</span>
+            </div>
+          </button>
+
+          <!-- Microsoft Store Button -->
+          <button class="store-badge-btn trigger-coming-soon" data-platform="Microsoft Store" type="button">
+            <svg class="store-icon-svg" viewBox="0 0 88 88" fill="none">
+              <path fill="#F25022" d="M0 0h41.5v41.5H0z"/>
+              <path fill="#7FBA00" d="M46.5 0H88v41.5H46.5z"/>
+              <path fill="#00A4EF" d="M0 46.5h41.5V88H0z"/>
+              <path fill="#FFB900" d="M46.5 46.5H88V88H46.5z"/>
+            </svg>
+            <div class="badge-texts">
+              <span class="badge-small">Download from</span>
+              <span class="badge-title">Microsoft Store</span>
+            </div>
+          </button>
+
+          <a href="#pricing" class="btn-hero-pricing">
+            <span>View Pro Plans &rarr;</span>
+          </a>
         </div>
 
-        <div class="hero-meta">
-          <span>Windows 10 &amp; 11 (Setup &amp; Portable)</span>
+        <div class="hero-meta-badges">
+          <span>&#10003; Local-First (Zero Privacy Invasion)</span>
           <span>&bull;</span>
-          <span>Offline-First Local Storage</span>
+          <span>&#10003; Windows 10 &amp; 11 Native Architecture</span>
           <span>&bull;</span>
-          <span>UPI &amp; Razorpay Supported</span>
+          <span>&#10003; UPI &amp; Razorpay Secured Subscriptions</span>
+        </div>
+
+        <!-- 3D Interactive Mockup Showcase -->
+        <div class="hero-stage-3d">
+          <div class="mockup-window">
+            <div class="window-header">
+              <div class="window-dots">
+                <span class="dot-red"></span>
+                <span class="dot-yellow"></span>
+                <span class="dot-green"></span>
+              </div>
+              <div class="window-title">
+                <span>&#128274; PwnStay Desktop v1.0.0 &bull; Focus &amp; Study Hub</span>
+              </div>
+              <div style="font-size:0.75rem; color: #34d399; font-weight:700;">ACTIVE KIOSK</div>
+            </div>
+
+            <div class="window-body">
+              <!-- Left Sidebar -->
+              <div class="window-sidebar">
+                <div class="sidebar-label">Navigation</div>
+                <div class="sidebar-item active">&#128187; Local Drives</div>
+                <div class="sidebar-item">&#128221; Digital Notes</div>
+                <div class="sidebar-item">&#9654;&#65039; YouTube Study</div>
+                <div class="sidebar-item">&#128202; Deep Analytics</div>
+                <div class="sidebar-item">&#9729;&#65039; Cloud Backup</div>
+                <div class="sidebar-item">&#9881;&#65039; Preferences</div>
+              </div>
+
+              <!-- Main Content Mockup -->
+              <div class="window-main">
+                <div class="stage-banner">
+                  <div>
+                    <h4>Exam Lock Mode Engaged</h4>
+                    <p>Desktop icons hidden &bull; Social distractions suppressed</p>
+                  </div>
+                  <div class="timer-pill">
+                    <span>&#9201;</span>
+                    <span>03:45:12 REMAINING</span>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="sidebar-label">Connected Physical Windows Drives</div>
+                  <div class="drives-grid">
+                    <div class="drive-card">
+                      <div class="drive-name">💾 Local Disk (C:)</div>
+                      <div class="drive-bar"><div class="drive-bar-fill" style="width: 68%;"></div></div>
+                      <div class="drive-meta">142 GB free of 476 GB</div>
+                    </div>
+                    <div class="drive-card">
+                      <div class="drive-name">💾 Work Drive (D:)</div>
+                      <div class="drive-bar"><div class="drive-bar-fill" style="width: 44%;"></div></div>
+                      <div class="drive-meta">480 GB free of 931 GB</div>
+                    </div>
+                    <div class="drive-card">
+                      <div class="drive-name">💾 Study Storage (E:)</div>
+                      <div class="drive-bar"><div class="drive-bar-fill" style="width: 25%;"></div></div>
+                      <div class="drive-meta">712 GB free of 953 GB</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-subtle); border-radius:10px; padding:12px; display:flex; align-items:center; justify-content:space-between;">
+                  <div style="font-size:0.84rem; color:var(--text-secondary);">
+                    <strong>Active Study Document:</strong> Advanced_Algorithms_Lecture_09.pdf (Page 42/120)
+                  </div>
+                  <span style="font-size:0.75rem; background:rgba(52,211,153,0.15); color:#34d399; padding:3px 10px; border-radius:99px; font-weight:700;">Split-View Active</span>
+                </div>
+              </div>
+
+              <!-- Right Panel: Hydration & Analytics -->
+              <div class="window-right-panel">
+                <div class="sidebar-label">Hydration Engine</div>
+                <div class="bottle-widget">
+                  <div style="font-size:0.75rem; color:var(--text-muted);">Realistic 3D Water Tracker</div>
+                  <div class="bottle-3d-visual">
+                    <div class="water-fill"></div>
+                  </div>
+                  <div style="font-size:0.95rem; font-weight:800; color:#22D3EE;">1,800 ml / 2,500 ml</div>
+                  <div style="font-size:0.7rem; color:var(--text-muted); margin-top:2px;">Target: 72% Achieved</div>
+                </div>
+
+                <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border-subtle); border-radius:12px; padding:12px;">
+                  <div class="sidebar-label">Daily Study Score</div>
+                  <div style="font-size:1.4rem; font-weight:800; color:#34D399;">5.8 hrs</div>
+                  <div style="font-size:0.72rem; color:var(--text-muted);">+24% vs. last week</div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Features Section -->
+    <!-- Comprehensive 3D Features Section -->
     <section id="features">
       <div class="container">
         <div class="section-header">
-          <h2>Built for Deep Focus &amp; Serious Study</h2>
-          <p>Everything students and self-learners need to organize subjects, block distractions, and track real study hours.</p>
+          <span class="section-tag">Architecture &amp; Capabilities</span>
+          <h2>Engineered for Unbroken Concentration</h2>
+          <p>
+            PwnStay is designed from the ground up to solve the student productivity crisis. 
+            No addictive feeds, no tracking scripts, and no bypassable distractions.
+          </p>
         </div>
 
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="feature-icon">&#128274;</div>
-            <h3>Extended Focus Lock &amp; Kiosk</h3>
-            <p>Lock your screen in distraction-free Kiosk mode (up to 1 hour free, 1–24 hours on Pro) with desktop icon hiding and exam lock controls.</p>
+        <div class="features-3d-grid">
+          <!-- Feature 1: Focus Lock -->
+          <article class="feature-3d-card">
+            <div class="card-top-icon">&#128274;</div>
+            <h3>Extended Focus Lock &amp; Exam Kiosk</h3>
+            <p>
+              Engage non-bypassable fullscreen Kiosk mode (up to 1 hour in Free, 1–24 hours in Pro). 
+              Automatically hides desktop icons, blocks game launchers, and suppresses tab switching with native LockHook security.
+            </p>
+            <div class="feature-visual-preview">
+              <img src="./assets/img1.jpg" alt="Focus Lock Engine" style="width:100%; height:130px; object-fit:cover; border-radius:8px; margin-bottom:8px;" />
+              <div>&bull; Anti-Bypass System Hook &bull; 1–24hr Timed Sessions</div>
+            </div>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-icon">&#128193;</div>
-            <h3>Unified File &amp; Drive Explorer</h3>
-            <p>Browse physical Windows drives (C:, D:, E:) alongside study folders, with built-in full-screen PDF, Image, Audio, and Video viewers.</p>
+          <!-- Feature 2: Realistic 3D Hydration -->
+          <article class="feature-3d-card">
+            <div class="card-top-icon">&#128167;</div>
+            <h3>3D Hydration Engine &amp; Health Alerts</h3>
+            <p>
+              Study fatigue is often just dehydration. PwnStay renders an interactive 3D water bottle directly inside your workspace, 
+              providing spaced reminders, intake logging, and study ergonomics prompts.
+            </p>
+            <div class="feature-visual-preview">
+              <img src="./assets/img2.jpg" alt="3D Water Bottle Hydration" style="width:100%; height:130px; object-fit:cover; border-radius:8px; margin-bottom:8px;" />
+              <div>&bull; Physics Water Simulation &bull; Ergonomic Posture Alerts</div>
+            </div>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-icon">&#9654;&#65039;</div>
-            <h3>YouTube Study &amp; URL Downloader</h3>
-            <p>Watch curated study playlists without algorithmic distractions, extract metadata, and download videos directly via native streaming.</p>
+          <!-- Feature 3: Drive Explorer -->
+          <article class="feature-3d-card">
+            <div class="card-top-icon">&#128193;</div>
+            <h3>Local Windows Drive Explorer (C:, D:, E:)</h3>
+            <p>
+              Access your real hard drives without leaving the study portal. Built-in instant PDF reader with split-screen note-taking, 
+              clean image viewer, and fast local file creation without cloud latency.
+            </p>
+            <div class="feature-visual-preview">
+              <img src="./assets/img3.jpg" alt="Local Drive Explorer" style="width:100%; height:130px; object-fit:cover; border-radius:8px; margin-bottom:8px;" />
+              <div>&bull; Direct Local Disk Access &bull; Full-Screen PDF Annotator</div>
+            </div>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-icon">&#128221;</div>
-            <h3>Digital Notes &amp; Revision Queue</h3>
-            <p>Create rich-text study notes, checklists, code cards, and timetables. Export clean PDFs and stay on track with the active revision bar.</p>
+          <!-- Feature 4: Ad-Free YouTube Study -->
+          <article class="feature-3d-card">
+            <div class="card-top-icon">&#9654;&#65039;</div>
+            <h3>Distraction-Free YouTube Study Player</h3>
+            <p>
+              Watch educational playlists without recommended clickbait or comment rabbit holes. 
+              Extract syllabus topics, download lectures offline with native streaming, and save bookmarks directly.
+            </p>
+            <div class="feature-visual-preview">
+              <img src="./assets/img4.jpg" alt="YouTube Study Hub" style="width:100%; height:130px; object-fit:cover; border-radius:8px; margin-bottom:8px;" />
+              <div>&bull; Zero Recommended Feeds &bull; Native Offline Streaming</div>
+            </div>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-icon">&#128202;</div>
-            <h3>Deep Study Analytics &amp; Reports</h3>
-            <p>Track Folder, PDF, Video, App, Weekly, and Calendar study metrics and export comprehensive PDF study progress reports.</p>
+          <!-- Feature 5: Digital Notes Studio -->
+          <article class="feature-3d-card">
+            <div class="card-top-icon">&#128221;</div>
+            <h3>Notes Studio, Code Cards &amp; Revision Queue</h3>
+            <p>
+              Draft Markdown checklists, formula cheat sheets, and syntax-highlighted code cards. 
+              The active Spaced Repetition Bar ensures topics are revised exactly when memory decay begins.
+            </p>
+            <div class="feature-visual-preview">
+              <img src="./assets/img5.jpg" alt="Notes & Code Cards" style="width:100%; height:130px; object-fit:cover; border-radius:8px; margin-bottom:8px;" />
+              <div>&bull; Code Snippet Highlighter &bull; One-Click Clean PDF Export</div>
+            </div>
           </article>
 
-          <article class="feature-card">
-            <div class="feature-icon">&#9729;&#65039;</div>
-            <h3>Cloud Auto-Backup &amp; Sync</h3>
-            <p>Keep your study library safe with scheduled Google Drive JSON auto-backups and cross-reinstall Pro subscription sync.</p>
+          <!-- Feature 6: Deep Study Analytics -->
+          <article class="feature-3d-card">
+            <div class="card-top-icon">&#128202;</div>
+            <h3>Deep Study Analytics &amp; PDF Report Suite</h3>
+            <p>
+              Track exact hours spent on PDFs, videos, and revision. Generate comprehensive weekly progress reports 
+              and download executive summary PDFs suitable for teachers, parents, or personal accountability.
+            </p>
+            <div class="feature-visual-preview">
+              <img src="./assets/img6.jpg" alt="Study Analytics" style="width:100%; height:130px; object-fit:cover; border-radius:8px; margin-bottom:8px;" />
+              <div>&bull; Subject Time Allocation &bull; Automated PDF Scorecards</div>
+            </div>
           </article>
+        </div>
+
+        <!-- Compliance & Privacy Guarantee Banner -->
+        <div class="compliance-banner">
+          <div class="compliance-icon">&#128737;&#65039;</div>
+          <div class="compliance-text">
+            <h4>Privacy-By-Design: Your Local Files Never Leave Your Machine</h4>
+            <p>
+              Unlike conventional cloud tools that upload your disk contents, PwnStay's file explorer functions <strong>100% locally on your computer</strong>. 
+              We collect zero telemetry on your personal files, notes, or directory structures. We do not sell, broker, or monetize student data.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Pricing Section -->
-    <section id="pricing">
+    <!-- Pricing Section (Accurate ₹25 Monthly & ₹285 Annual) -->
+    <section id="pricing" class="pricing-section">
       <div class="container">
         <div class="section-header">
-          <h2>Simple, Transparent Pricing</h2>
-          <p>Start free with core study tools, or upgrade to PwnStay Pro via UPI / Razorpay for unlimited power.</p>
+          <span class="section-tag">Affordable Student Pricing</span>
+          <h2>Simple, Transparent Plans Built for Everyone</h2>
+          <p>Start with our generous free tier, or unlock limitless study sessions with PwnStay Pro.</p>
         </div>
 
         <div class="pricing-grid">
-          <!-- Free Plan -->
+          <!-- Free Tier -->
           <div class="pricing-card">
-            <div class="plan-name">PwnStay Free</div>
-            <div class="plan-price">&#8377;0 <span>/ forever</span></div>
-            <div class="plan-sub">Great for getting started</div>
-            <ul class="plan-list">
-              <li>Up to 20 Study Folders</li>
-              <li>Up to 100 Files per Folder</li>
-              <li>Up to 10 YouTube Study Videos &amp; 3 Playlists</li>
-              <li>Focus Lock up to 60 Minutes</li>
-              <li>Local Drive Explorer &amp; Built-in Viewers</li>
+            <div class="plan-title">PwnStay Free</div>
+            <div class="plan-desc">Essential focus and drive tools for self-directed students.</div>
+            <div class="plan-cost-wrap">
+              <span class="plan-amount">&#8377;0</span>
+              <span class="plan-period">/ forever</span>
+            </div>
+            <div class="plan-savings-pill">No credit card or payment required</div>
+            <ul class="plan-features-list">
+              <li><span class="check-icon">&#10003;</span> Up to 20 Study Subject Folders</li>
+              <li><span class="check-icon">&#10003;</span> Up to 100 Files per Folder</li>
+              <li><span class="check-icon">&#10003;</span> 10 YouTube Study Links &amp; 3 Playlists</li>
+              <li><span class="check-icon">&#10003;</span> Up to 60 Minutes Focus Lock per session</li>
+              <li><span class="check-icon">&#10003;</span> Physical Windows Drive Explorer (C:, D:, E:)</li>
+              <li><span class="check-icon">&#10003;</span> Built-in PDF &amp; Media Viewers</li>
             </ul>
-            <a href="#contact" class="btn-secondary">Download Free</a>
+            <button class="btn-plan btn-plan-free trigger-coming-soon" data-platform="Download" type="button">Download Free</button>
           </div>
 
-          <!-- Monthly Plan -->
+          <!-- Monthly Pro (₹25/month) -->
           <div class="pricing-card">
-            <div class="plan-name">PwnStay Pro Monthly</div>
-            <div class="plan-price">&#8377;99 <span>/ month</span></div>
-            <div class="plan-sub">Flexible monthly access</div>
-            <ul class="plan-list">
-              <li>Unlimited Folders, Files &amp; YouTube Study</li>
-              <li>Extended Focus Lock (1–24 Hours + Icon Hide)</li>
-              <li>Digital Notes Creation &amp; PDF Export</li>
-              <li>Deep Study Analytics &amp; PDF Reports</li>
-              <li>Google Drive Cloud Auto-Backup &amp; Sync</li>
+            <div class="plan-title">PwnStay Pro Monthly</div>
+            <div class="plan-desc">Full study suite power on a flexible month-to-month basis.</div>
+            <div class="plan-cost-wrap">
+              <span class="plan-amount">&#8377;25</span>
+              <span class="plan-period">/ month</span>
+            </div>
+            <div class="plan-savings-pill">Affordable micro-subscription</div>
+            <ul class="plan-features-list">
+              <li><span class="check-icon">&#10003;</span> <strong>Unlimited</strong> Folders, Files &amp; Storage</li>
+              <li><span class="check-icon">&#10003;</span> <strong>Extended 1–24 Hour</strong> Focus Lock</li>
+              <li><span class="check-icon">&#10003;</span> Desktop Icon Hiding &amp; Distraction Suppressor</li>
+              <li><span class="check-icon">&#10003;</span> Digital Notes Studio &amp; PDF Export</li>
+              <li><span class="check-icon">&#10003;</span> Deep Analytics Suite &amp; Weekly PDF Reports</li>
+              <li><span class="check-icon">&#10003;</span> Google Drive Cloud Auto-Backup</li>
             </ul>
-            <a href="#contact" class="btn-secondary">Choose Monthly</a>
+            <button class="btn-plan btn-plan-free trigger-coming-soon" data-platform="Monthly Subscription" type="button">Select Monthly</button>
           </div>
 
-          <!-- Annual Plan -->
+          <!-- Annual Pro (₹285/year - 5% Discount) -->
           <div class="pricing-card featured">
-            <div class="popular-pill">40% OFF &bull; Best Value</div>
-            <div class="plan-name">PwnStay Pro Annual</div>
-            <div class="plan-price">&#8377;699 <span>/ year</span></div>
-            <div class="plan-sub">Equivalent to &#8377;58/month</div>
-            <ul class="plan-list">
-              <li>Everything in PwnStay Pro Monthly</li>
-              <li>Cross-Reinstall Subscription Persistence</li>
-              <li>Priority Feature Updates &amp; Bug Fixes</li>
-              <li>UPI, Cards, Netbanking via Razorpay</li>
-              <li>Direct Email Support</li>
+            <div class="popular-badge">5% OFF &bull; Best Value</div>
+            <div class="plan-title">PwnStay Pro Annual</div>
+            <div class="plan-desc">Maximum savings for dedicated exam and competitive study prep.</div>
+            <div class="plan-cost-wrap">
+              <span class="plan-amount">&#8377;285</span>
+              <span class="plan-period">/ year</span>
+            </div>
+            <div class="plan-savings-pill">Just &#8377;23.75/month &bull; 5% Full-Year Discount</div>
+            <ul class="plan-features-list">
+              <li><span class="check-icon">&#10003;</span> <strong>Everything in Pro Monthly</strong></li>
+              <li><span class="check-icon">&#10003;</span> Cross-Reinstall License Persistence via Supabase</li>
+              <li><span class="check-icon">&#10003;</span> Priority Feature Updates &amp; Exam Lock Enhancements</li>
+              <li><span class="check-icon">&#10003;</span> Razorpay UPI, Debit/Credit Card, &amp; Netbanking</li>
+              <li><span class="check-icon">&#10003;</span> Direct Developer Email Support</li>
             </ul>
-            <a href="#contact" class="btn-primary">Upgrade to Pro Annual</a>
+            <button class="btn-plan btn-plan-pro trigger-coming-soon" data-platform="Annual Pro Subscription" type="button">Upgrade to Pro Annual</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Policies & Legal Hub -->
+    <!-- Policies & Legal Hub Section -->
     <section id="policies">
       <div class="container">
         <div class="section-header">
-          <h2>Legal, Privacy &amp; Policies</h2>
-          <p>Clear terms governing your use of the PwnStay desktop software, cloud sync, and Pro subscriptions.</p>
+          <span class="section-tag">Compliance &amp; Consumer Trust</span>
+          <h2>Legal, Privacy &amp; Operational Policies</h2>
+          <p>Full transparency on user privacy, liability limitations, and subscription rules.</p>
         </div>
 
-        <div class="policy-notice">
-          <div>&#9888;&#65039;</div>
+        <!-- Dynamic Policy Alert -->
+        <div class="policy-warning-card">
+          <div style="font-size:1.5rem;">&#9888;&#65039;</div>
           <div>
-            <strong>Important Notice — Policies &amp; Terms Can Change at Any Time</strong>
+            <strong>Notice of Dynamic Policies &amp; Right to Amend</strong>
             <p>
-              All policies on this website — including our <strong>Privacy Policy</strong>, <strong>Terms &amp; Conditions</strong>,
-              <strong>Refund &amp; Cancellation Policy</strong>, subscription pricing, and feature limits — are subject to change or
-              modification at any time without prior notice. Continued use of PwnStay after any update constitutes acceptance of the revised terms.
+              Please note: All policies outlined on this website — including the <strong>Privacy Policy</strong>, <strong>Terms &amp; Conditions</strong>, 
+              <strong>Refund &amp; Cancellation Policy</strong>, pricing tiers, and feature quotas — are subject to change, modification, or updates 
+              at any time without prior individual notice. Continued use of PwnStay following any update signifies your acceptance of the revised terms.
             </p>
           </div>
         </div>
 
-        <div class="legal-hub">
-          <div class="legal-tabs" role="tablist">
-            <button class="legal-tab active" data-target="panel-privacy" type="button">Privacy Policy</button>
-            <button class="legal-tab" data-target="panel-terms" type="button">Terms &amp; Conditions</button>
-            <button class="legal-tab" data-target="panel-refund" type="button">Refund &amp; Cancellation Policy</button>
+        <!-- Interactive Legal Tabs -->
+        <div class="legal-hub-container">
+          <div class="legal-tab-buttons" role="tablist">
+            <button class="legal-tab-btn active" data-target="tab-privacy" type="button">Privacy Policy</button>
+            <button class="legal-tab-btn" data-target="tab-terms" type="button">Terms &amp; Conditions</button>
+            <button class="legal-tab-btn" data-target="tab-refund" type="button">Refund &amp; Cancellation</button>
           </div>
 
-          <!-- Privacy Policy Tab -->
-          <div id="panel-privacy" class="legal-panel active">
+          <!-- Privacy Policy Tab Content -->
+          <div id="tab-privacy" class="legal-tab-content active">
             <h3>Privacy Policy</h3>
-            <p class="legal-updated">Effective Date: November 27, 2026 &bull; Subject to change at any time</p>
+            <div class="legal-date-tag">Effective Date: November 27, 2026 &bull; Compliant with Google Play &amp; Razorpay Standards</div>
             <p>
-              PwnStay ("we", "our", "us") respects your privacy. PwnStay is designed as a local-first Windows desktop
-              application so your study files, folders, and local notes stay primarily on your own device.
+              PwnStay ("we", "our", "us") values your privacy. PwnStay operates on a strict <strong>local-first architecture</strong>, 
+              ensuring that your study files, notes, and local files remain private to your personal device.
             </p>
-            <h4>1. Information We Collect</h4>
+            <h4>1. Minimal Data Collection &amp; Exact Purpose</h4>
             <ul>
-              <li><strong>Account &amp; Subscription Data:</strong> When you purchase or sync PwnStay Pro, we process your email address, user ID, plan ID, and payment/order references via Supabase and Razorpay to activate and restore your license across reinstalls.</li>
-              <li><strong>Payment Information:</strong> Payments are processed securely by Razorpay (UPI, cards, netbanking). PwnStay never stores your card numbers, CVV, or UPI PIN.</li>
-              <li><strong>Optional Cloud Backup:</strong> If you enable Google Drive Auto-Backup, PwnStay accesses only the backup files/folders you authorize for syncing your study data.</li>
-              <li><strong>Local Files:</strong> Files viewed in the built-in File Explorer remain on your local storage and are never uploaded to our servers.</li>
+              <li><strong>Subscription Identity:</strong> When activating PwnStay Pro, we collect your email address and payment/order identifiers via Razorpay and Supabase. This is strictly required to verify payment legitimacy and restore your Pro license across desktop reinstalls.</li>
+              <li><strong>Zero Local File Telemetry:</strong> Files, directories, PDFs, and images browsed in PwnStay's local Drive Explorer (C:, D:, E:) are read strictly in-memory on your machine. They are never transmitted, analyzed, or stored on our servers.</li>
+              <li><strong>Google Drive Cloud Backup:</strong> Cloud synchronization is strictly optional. If enabled, PwnStay interacts only with the designated backup folder authorized by you in your personal Google Drive account.</li>
+              <li><strong>Payment Security:</strong> All financial transactions are processed by Razorpay. PwnStay never collects, sees, or stores credit card numbers, CVVs, or UPI PINs.</li>
             </ul>
-            <h4>2. How We Use Information</h4>
-            <ul>
-              <li>To verify Pro subscriptions, prevent unauthorized usage, and restore purchases after app reinstalls.</li>
-              <li>To provide customer support when you contact us at <a href="mailto:pawandhiwar7@gmail.com" style="color:var(--accent-light)">pawandhiwar7@gmail.com</a>.</li>
-            </ul>
-            <h4>3. Changes to This Privacy Policy</h4>
-            <p>
-              We reserve the right to update, modify, or replace any part of this Privacy Policy at any time without prior notice.
-              Please review this page periodically for updates.
-            </p>
+            <h4>2. Data Sharing</h4>
+            <p>We do not sell, rent, or trade personal data to third parties, advertisers, or data brokers under any circumstances.</p>
+            <h4>3. Policy Updates</h4>
+            <p>This policy may be amended at any time. Material changes will be updated on this page.</p>
           </div>
 
-          <!-- Terms & Conditions Tab -->
-          <div id="panel-terms" class="legal-panel">
+          <!-- Terms & Conditions Tab Content -->
+          <div id="tab-terms" class="legal-tab-content">
             <h3>Terms &amp; Conditions</h3>
-            <p class="legal-updated">Effective Date: November 27, 2026 &bull; Subject to change at any time</p>
-            <p>
-              By downloading, installing, or using PwnStay, you agree to be bound by these Terms &amp; Conditions.
-            </p>
-            <h4>1. License &amp; Permitted Use</h4>
+            <div class="legal-date-tag">Effective Date: November 27, 2026 &bull; Dynamic &amp; Subject to Change</div>
+            <p>By downloading, installing, or subscribing to PwnStay, you accept and agree to the following terms:</p>
+            <h4>1. License Grant &amp; Restrictions</h4>
             <ul>
-              <li>PwnStay grants you a personal, non-exclusive, non-transferable license to use the software on your Windows device.</li>
-              <li>You may not reverse engineer, redistribute, resell, or bypass subscription/paywall checks.</li>
+              <li>You are granted a revocable, non-exclusive, non-transferable license to use PwnStay for personal and academic purposes.</li>
+              <li>You agree not to decompile, reverse-engineer, bypass paywall mechanisms, or resell PwnStay binaries.</li>
             </ul>
-            <h4>2. Focus Lock &amp; Kiosk Mode Disclaimer</h4>
+            <h4>2. Focus Lock &amp; Comprehensive Limitation of Liability</h4>
             <ul>
-              <li>Focus Lock is a productivity tool designed to restrict distractions during study sessions. You are responsible for saving any active work before starting an extended Focus Lock session.</li>
+              <li><strong>Self-Discipline Tool:</strong> PwnStay's Focus Lock and Exam Kiosk are voluntary productivity aids. You acknowledge that it is your sole responsibility to save all unsaved work, projects, and documents before initiating a Focus Lock session.</li>
+              <li><strong>"As-Is" Provision:</strong> To the maximum extent permitted by applicable law, PwnStay is provided "as is" and "as available", without warranties of any kind.</li>
+              <li><strong>No Liability for Disruptions:</strong> In no event shall PwnStay, its developers, or affiliates be liable for any direct, indirect, incidental, or consequential damages, including loss of data, missed deadlines, third-party API outages (e.g., YouTube or Google Drive), or hardware malfunctions.</li>
             </ul>
-            <h4>3. Subscriptions &amp; Pricing</h4>
-            <ul>
-              <li>PwnStay Pro is offered in Monthly (&#8377;99/month) and Annual (&#8377;699/year) plans, or such updated pricing as displayed in the app.</li>
-              <li>Features, free-tier quotas, and subscription prices may be adjusted at any time.</li>
-            </ul>
-            <h4>4. Right to Modify Everything</h4>
-            <p>
-              All terms, conditions, policies, app features, and pricing may change at any time at our sole discretion without prior notice.
-            </p>
+            <h4>3. Right to Modify Terms &amp; Features</h4>
+            <p>We reserve the unconditional right to update features, subscription pricing, and terms at any time at our discretion without prior notice.</p>
           </div>
 
-          <!-- Refund Policy Tab -->
-          <div id="panel-refund" class="legal-panel">
+          <!-- Refund Policy Tab Content -->
+          <div id="tab-refund" class="legal-tab-content">
             <h3>Refund &amp; Cancellation Policy</h3>
-            <p class="legal-updated">Effective Date: November 27, 2026 &bull; Subject to change at any time</p>
-            <p>
-              Thank you for choosing PwnStay Pro. Because PwnStay Pro is a digital software subscription with immediate access to all Pro features, please review our refund terms carefully.
-            </p>
-            <h4>1. Refund Eligibility</h4>
+            <div class="legal-date-tag">Effective Date: November 27, 2026 &bull; Razorpay &amp; App Store Aligned</div>
+            <p>PwnStay Pro delivers immediate digital access to advanced desktop productivity utilities. Please review our refund provisions:</p>
+            <h4>1. Eligibility for Refunds</h4>
             <ul>
-              <li><strong>Duplicate or Failed Activation:</strong> If you were charged twice or your Pro subscription did not activate after a successful payment, we will issue a full refund or manually activate your plan upon verification.</li>
-              <li><strong>Technical Issues:</strong> Refund requests for genuine, unresolved technical issues may be considered within <strong>7 days</strong> of purchase by emailing <a href="mailto:pawandhiwar7@gmail.com" style="color:var(--accent-light)">pawandhiwar7@gmail.com</a> with your Payment ID / Order ID.</li>
-              <li><strong>Non-Refundable Cases:</strong> Partial-period refunds after 7 days of active Pro usage are generally not provided unless required by applicable law.</li>
+              <li><strong>Duplicate Transactions:</strong> In the event of an accidental double charge or billing error, 100% of the duplicate amount will be refunded immediately upon verification.</li>
+              <li><strong>Non-Activation or Technical Defect:</strong> If payment succeeds but your Pro subscription fails to activate and our support cannot resolve the issue within <strong>7 business days</strong>, you are entitled to a full refund.</li>
+              <li><strong>Change of Mind:</strong> Because digital features are instantly unlocked upon checkout, requests made after active consumption of Pro features are generally non-refundable unless required by applicable law.</li>
             </ul>
-            <h4>2. Cancellations</h4>
+            <h4>2. Refund Initiation &amp; Processing Window</h4>
             <ul>
-              <li>You may cancel or choose not to renew your subscription at any time before the next billing cycle. Your Pro access remains active until the end of the current paid period.</li>
+              <li>To request a refund, email <a href="mailto:pawandhiwar7@gmail.com" style="color:var(--accent-light);">pawandhiwar7@gmail.com</a> with your Razorpay Payment ID and registered email.</li>
+              <li>Approved refunds are routed back to the original payment source (UPI account or bank card) within <strong>5 to 7 business days</strong>.</li>
             </ul>
-            <h4>3. Refund Processing Timeline</h4>
-            <ul>
-              <li>Approved refunds are processed via Razorpay to your original payment method (UPI/Bank/Card) within <strong>5–7 business days</strong>.</li>
-            </ul>
-            <h4>4. Policy Updates</h4>
-            <p>
-              This Refund &amp; Cancellation Policy may be updated or changed at any time without prior notice.
-            </p>
           </div>
 
-          <div class="standalone-links">
-            <span>Direct Policy URLs (for Verification / Bookmarking):</span>
-            <a href="privacy.html">privacy.html &rarr;</a>
-            <a href="terms.html">terms.html &rarr;</a>
-            <a href="refund.html">refund.html &rarr;</a>
+          <div class="direct-page-links">
+            <span>Direct Policy URLs for App Store / Razorpay Verification:</span>
+            <a href="privacy.html">Privacy Policy &rarr;</a>
+            <a href="terms.html">Terms &amp; Conditions &rarr;</a>
+            <a href="refund.html">Refund Policy &rarr;</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
+    <!-- Support & Direct Contact Section -->
+    <section id="contact" style="padding-top: 0;">
       <div class="container">
-        <div class="contact-box">
-          <div>
-            <h3>Need Help, Licensing Support, or Refunds?</h3>
-            <p>
-              Reach out to the PwnStay support team for subscription recovery, Razorpay payment queries, or Windows app feedback.
-            </p>
+        <div class="cta-banner">
+          <h2>Ready to Supercharge Your Academic Discipline?</h2>
+          <p>
+            PwnStay is preparing for public launch on both the Google Play Store and Microsoft Store. 
+            Have a question, feedback, or need commercial licensing? We're here to help.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:16px;">
+            <button class="store-badge-btn trigger-coming-soon" data-platform="Pre-Registration" type="button" style="background:#090d14;">
+              <span style="font-size:1.1rem;">&#128640;</span>
+              <div class="badge-texts">
+                <span class="badge-small">PRE-REGISTER NOW</span>
+                <span class="badge-title">Join Early Access</span>
+              </div>
+            </button>
+            <a href="mailto:pawandhiwar7@gmail.com" class="btn-hero-pricing" style="background:rgba(255,255,255,0.08);">
+              <span>Email Support: pawandhiwar7@gmail.com</span>
+            </a>
           </div>
-          <a href="mailto:pawandhiwar7@gmail.com" class="btn-primary">Email Support: pawandhiwar7@gmail.com</a>
         </div>
       </div>
     </section>
@@ -310,8 +513,11 @@
   <!-- Footer -->
   <footer>
     <div class="container footer-inner">
-      <div>&copy; 2026 PwnStay. All rights reserved. All policies &amp; terms are subject to change at any time.</div>
-      <div class="footer-links">
+      <div>
+        <div style="font-weight:700; color:#fff; margin-bottom:4px;">PwnStay &bull; Focus &amp; Study Hub</div>
+        <div>&copy; 2026 PwnStay. All rights reserved. Policies and pricing subject to change without notice.</div>
+      </div>
+      <div class="footer-nav">
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms &amp; Conditions</a>
         <a href="refund.html">Refund Policy</a>
@@ -320,17 +526,72 @@
     </div>
   </footer>
 
+  <!-- Coming Soon Modal for Google Play & Microsoft Store -->
+  <div id="comingSoonModal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-badge-pill">Store Review in Progress</div>
+      <h3 id="modalTitle">Launching Soon!</h3>
+      <p id="modalDescription">
+        PwnStay is currently undergoing certification and review for the <strong>Google Play Store</strong> and <strong>Microsoft Store</strong>.
+        Public download links and pre-registration will be activated immediately upon approval.
+      </p>
+      <div style="background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); border-radius:12px; padding:12px; margin-bottom:20px; font-size:0.85rem; color:var(--text-secondary);">
+        Need early access or APK/EXE testing builds? Contact: <br />
+        <a href="mailto:pawandhiwar7@gmail.com" style="color:var(--accent-light); font-weight:600;">pawandhiwar7@gmail.com</a>
+      </div>
+      <button id="closeModalBtn" class="modal-close-btn" type="button">Got It &bull; Continue Exploring</button>
+    </div>
+  </div>
+
   <script>
-    const tabs = document.querySelectorAll('.legal-tab');
-    const panels = document.querySelectorAll('.legal-panel');
-    tabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        tabs.forEach(t => t.classList.remove('active'));
-        panels.forEach(p => p.classList.remove('active'));
-        tab.classList.add('active');
-        const target = document.getElementById(tab.dataset.target);
+    // Tab Switching
+    const tabButtons = document.querySelectorAll('.legal-tab-btn');
+    const tabContents = document.querySelectorAll('.legal-tab-content');
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => b.classList.remove('active'));
+        tabContents.forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        const target = document.getElementById(btn.dataset.target);
         if (target) target.classList.add('active');
       });
+    });
+
+    // Coming Soon Modal Handlers
+    const modal = document.getElementById('comingSoonModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDescription');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const triggers = document.querySelectorAll('.trigger-coming-soon');
+
+    triggers.forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const platform = trigger.dataset.platform || 'Store';
+        modalTitle.textContent = `${platform} — Coming Soon!`;
+        modalDesc.innerHTML = `PwnStay v1.0.0 is currently under review on <strong>${platform}</strong>. Official downloads and automatic updates will be live shortly. Stay tuned!`;
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    closeModalBtn.addEventListener('click', () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
     });
   </script>
 </body>

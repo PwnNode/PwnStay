@@ -4,83 +4,128 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms &amp; Conditions — PwnStay</title>
+  <meta name="description" content="PwnStay Terms &amp; Conditions. Software license, Focus Lock usage guidelines, comprehensive limitation of liability, and dynamic policy terms." />
   <link rel="icon" type="image/png" href="./assets/pwnstay_logo.png" />
   <link rel="shortcut icon" href="./assets/pwnstay.ico" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <div class="bg-ambient"></div>
+  <div class="grid-overlay"></div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
+        <div class="brand-icon-wrap">
+          <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
+        </div>
         <span>Pwn<span class="accent">Stay</span></span>
       </a>
+
       <nav class="nav-links">
-        <a href="index.html">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
         <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="refund.html">Refund</a>
+        <a href="terms.html" style="color:var(--accent-light);">Terms</a>
+        <a href="refund.html">Refunds</a>
       </nav>
-      <a href="index.html#pricing" class="nav-cta">Back to App</a>
+
+      <div class="nav-cta-group">
+        <a href="index.html" class="btn-nav-store">Back to Home</a>
+      </div>
     </div>
   </header>
 
-  <main class="container legal-page-wrap">
-    <div class="policy-notice">
-      <div>&#9888;&#65039;</div>
+  <main class="container standalone-legal-wrap">
+    <div class="policy-warning-card">
+      <div style="font-size:1.5rem;">&#9888;&#65039;</div>
       <div>
-        <strong>Dynamic Terms Notice</strong>
-        <p>These Terms &amp; Conditions, along with all policies, pricing, and software features, can change at any time without prior notice.</p>
+        <strong>Notice of Dynamic Terms &amp; Conditions</strong>
+        <p>
+          These Terms &amp; Conditions, as well as our software capabilities, pricing structures, and operational guidelines, 
+          are dynamic and subject to alteration, revision, or replacement at any time without prior written notice.
+        </p>
       </div>
     </div>
 
-    <article class="legal-page-card">
+    <article class="standalone-legal-box">
       <h1>Terms &amp; Conditions</h1>
-      <p class="legal-updated">Last Updated: November 27, 2026 &bull; PwnStay (Focus &amp; Study Hub)</p>
+      <div class="legal-date-tag">Last Updated: November 27, 2026 &bull; PwnStay Enterprise &amp; Consumer Licensing</div>
 
       <p>
-        By downloading, installing, or using PwnStay, you agree to these Terms &amp; Conditions. If you do not agree, please discontinue use of the software.
+        Welcome to PwnStay. By downloading, installing, accessing, or subscribing to the PwnStay desktop application, 
+        mobile application, or associated services, you agree to be bound legally by these Terms &amp; Conditions. 
+        If you disagree with any portion of these terms, you must discontinue use and uninstall the software immediately.
       </p>
 
-      <h2>1. Software License</h2>
+      <h2>1. Software License &amp; Scope of Use</h2>
       <ul>
-        <li>PwnStay grants you a personal, non-exclusive, non-transferable license to install and use the software on your Windows computer.</li>
-        <li>You may not decompile, reverse engineer, redistribute, resell, or attempt to bypass subscription verification or paywall controls.</li>
+        <li><strong>Grant of License:</strong> PwnStay grants you a personal, revocable, non-exclusive, non-transferable license to install and run the software on compatible Windows and Android personal computing devices.</li>
+        <li><strong>Prohibited Actions:</strong> You may not reverse-engineer, decompile, disassemble, attempt to decrypt subscription validation mechanisms, create derivative works, redistribute, or resell PwnStay binaries without explicit prior written authorization.</li>
       </ul>
 
-      <h2>2. Focus Lock &amp; Kiosk Mode</h2>
+      <h2>2. Focus Lock &amp; Exam Kiosk Mode Operational Rules</h2>
       <ul>
-        <li>Focus Lock is a self-discipline and productivity feature that places the app in fullscreen Kiosk mode and restricts distractions.</li>
-        <li>You are responsible for saving any open work before starting a Focus Lock session.</li>
+        <li><strong>Voluntary Self-Discipline Aid:</strong> PwnStay includes strict Kiosk and Focus Lock features designed to suppress distractions, hide desktop icons, and enforce study discipline. Engaging these features is entirely voluntary and undertaken at your own initiative.</li>
+        <li><strong>User Responsibility for Open Work:</strong> You are strictly and exclusively responsible for saving, closing, and securing all active documents, unsaved project files, and background workflows prior to initiating an extended Focus Lock session (1–24 hours). PwnStay is not responsible for unsaved work lost during or after a focus lock session.</li>
       </ul>
 
-      <h2>3. Subscriptions &amp; Pricing</h2>
-      <ul>
-        <li>PwnStay offers a Free tier and paid Pro plans (currently &#8377;99/month and &#8377;699/year via Razorpay/UPI).</li>
-        <li>Free-tier limits, Pro features, and pricing may be updated or changed at any time.</li>
-      </ul>
-
-      <h2>4. Third-Party Services</h2>
-      <ul>
-        <li>Optional integrations such as Google Drive backup, Supabase sync, Razorpay checkout, and YouTube study playback are subject to their respective providers' terms.</li>
-      </ul>
-
-      <h2>5. Right to Modify Everything</h2>
+      <h2>3. Disclaimer of Warranties &amp; "As-Is" Provision</h2>
       <p>
-        All Terms &amp; Conditions, Privacy Policy, Refund Policy, features, and pricing are subject to change at any time at our sole discretion without prior notice.
+        To the maximum extent permitted by applicable law, PwnStay is provided on an <strong>"AS IS" and "AS AVAILABLE"</strong> basis, 
+        with all faults and without warranty of any kind, whether express, implied, or statutory. 
+        We disclaim all warranties, including without limitation merchantability, fitness for a particular purpose, non-infringement, 
+        and uninterrupted or error-free operation.
+      </p>
+
+      <h2>4. Comprehensive Limitation of Liability</h2>
+      <p>
+        In accordance with standard global software practices, in no event shall PwnStay, its developers, affiliates, or licensors 
+        be liable for any direct, indirect, incidental, special, punitive, or consequential damages whatsoever, including but not limited to:
+      </p>
+      <ul>
+        <li>Loss of data, file corruption, or storage drive errors.</li>
+        <li>Loss of profits, business interruptions, or academic/exam consequences.</li>
+        <li>Third-party platform outages, API shifts, or disruptions (including Google Drive, YouTube, Razorpay, or operating system updates).</li>
+        <li>Hardware defects or operating system crashes occurring during software usage.</li>
+      </ul>
+      <p>
+        Under no circumstances shall our total aggregate liability exceed the total subscription fees actually paid by you to PwnStay 
+        during the three (3) months immediately preceding the event giving rise to the claim.
+      </p>
+
+      <h2>5. Subscriptions, Pricing &amp; Billing</h2>
+      <ul>
+        <li><strong>Tiers:</strong> PwnStay provides a Free tier alongside PwnStay Pro, priced at <strong>₹25/month</strong> (Monthly) and <strong>₹285/year</strong> (Annual — including a 5% full-year discount).</li>
+        <li><strong>Dynamic Pricing:</strong> Subscription amounts, promo offers, and tier quotas are subject to change at any time.</li>
+        <li><strong>Billing Processing:</strong> Payments are processed via authorized third-party gateways (Razorpay and Google Play Billing).</li>
+      </ul>
+
+      <h2>6. Dynamic Amendments to Terms</h2>
+      <p>
+        We reserve the full, unconditional right to modify, replace, or update these Terms &amp; Conditions and all related policies 
+        at our sole discretion at any time without prior individual notification.
+      </p>
+
+      <h2>7. Contact Information</h2>
+      <p>
+        For inquiries regarding these terms, contact us at: <br />
+        <a href="mailto:pawandhiwar7@gmail.com" style="color:var(--accent-light); font-weight:700;">pawandhiwar7@gmail.com</a>
       </p>
     </article>
   </main>
 
   <footer>
     <div class="container footer-inner">
-      <div>&copy; 2026 PwnStay. Terms subject to change at any time.</div>
-      <div class="footer-links">
+      <div>&copy; 2026 PwnStay. All rights reserved. Policies subject to change without notice.</div>
+      <div class="footer-nav">
         <a href="index.html">Home</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="refund.html">Refund Policy</a>
+        <a href="mailto:pawandhiwar7@gmail.com">Contact</a>
       </div>
     </div>
   </footer>
