@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=3.1" />
+  <link rel="stylesheet" href="./styles.css?v=3.2" />
 </head>
 <body>
   <div class="bg-ambient"></div>
@@ -118,23 +118,23 @@
               <div class="window-title">
                 <span>📖 PwnStay Academic Workstation &bull; Target: Final Exams 2026</span>
               </div>
-              <div style="font-size:0.75rem; color: #34d399; font-weight:700;">🔥 14-DAY STUDY STREAK</div>
+              <div class="window-header-streak">🔥 14-DAY STUDY STREAK</div>
             </div>
 
             <div class="window-body">
-              <!-- Left Sidebar: Academic Subjects -->
-              <div class="window-sidebar">
-                <div class="sidebar-label">Study Subject Vaults</div>
-                <div class="sidebar-item active">&#128218; Computer Networks (C:)</div>
-                <div class="sidebar-item">&#128217; Operating Systems (D:)</div>
-                <div class="sidebar-item">&#128215; Data Structures &amp; Algo</div>
-                <div class="sidebar-item">&#9654;&#65039; MIT / NPTEL Lectures</div>
-                <div class="sidebar-item">&#128197; Exam Revision Schedule</div>
-                <div class="sidebar-item">&#128202; Weekly Study Report</div>
-              </div>
-
-              <!-- Main Content: Active Study Session -->
+              <!-- Main Study Station Area -->
               <div class="window-main">
+                <!-- Subject Vault Tabs -->
+                <div class="subject-tabs-bar">
+                  <span class="sidebar-label" style="margin: 0; align-self: center;">Vaults:</span>
+                  <div class="subject-tab-item active">&#128218; Computer Networks (C:)</div>
+                  <div class="subject-tab-item">&#128217; Operating Systems (D:)</div>
+                  <div class="subject-tab-item">&#128215; Data Structures &amp; Algo</div>
+                  <div class="subject-tab-item">&#9654;&#65039; MIT / NPTEL Lectures</div>
+                  <div class="subject-tab-item">&#128197; Exam Schedule</div>
+                </div>
+
+                <!-- Active Session Banner -->
                 <div class="stage-banner">
                   <div>
                     <h4>Exam Mode Active &bull; Subject: Computer Networks</h4>
@@ -146,32 +146,34 @@
                   </div>
                 </div>
 
+                <!-- Local Course Material Storage -->
                 <div>
                   <div class="sidebar-label">Local Course Material Storage (Offline &bull; Zero Server Leak)</div>
                   <div class="drives-grid">
                     <div class="drive-card">
                       <div class="drive-name">💾 Semester Notes (C:)</div>
                       <div class="drive-bar"><div class="drive-bar-fill" style="width: 72%;"></div></div>
-                      <div class="drive-meta">42 Subject Folders &bull; 310 PDFs</div>
+                      <div class="drive-meta">42 Folders &bull; 310 PDFs</div>
                     </div>
                     <div class="drive-card">
                       <div class="drive-name">💾 Video Lectures (D:)</div>
                       <div class="drive-bar"><div class="drive-bar-fill" style="width: 55%;"></div></div>
-                      <div class="drive-meta">18 Video Playlists &bull; Offline</div>
+                      <div class="drive-meta">18 Playlists &bull; Offline</div>
                     </div>
                     <div class="drive-card">
                       <div class="drive-name">💾 Question Banks (E:)</div>
                       <div class="drive-bar"><div class="drive-bar-fill" style="width: 30%;"></div></div>
-                      <div class="drive-meta">10 Years Solved Papers</div>
+                      <div class="drive-meta">10 Yrs Solved Papers</div>
                     </div>
                   </div>
                 </div>
 
-                <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-subtle); border-radius:10px; padding:12px; display:flex; align-items:center; justify-content:space-between;">
-                  <div style="font-size:0.84rem; color:var(--text-secondary);">
-                    <strong>Current Active Reader:</strong> UGC_NET_Computer_Networks_Complete_Master_Guide.pdf (Page 84/320)
+                <!-- Active Reader -->
+                <div class="active-reader-strip">
+                  <div class="reader-file-info">
+                    <strong>Current Active Reader:</strong> UGC_NET_Computer_Networks_Master_Guide.pdf (Page 84/320)
                   </div>
-                  <span style="font-size:0.75rem; background:rgba(52,211,153,0.15); color:#34d399; padding:3px 10px; border-radius:99px; font-weight:700;">Split-Screen Note-Taking</span>
+                  <span class="reader-badge">Split-Screen Note-Taking</span>
                 </div>
               </div>
 
