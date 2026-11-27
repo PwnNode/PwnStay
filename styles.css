@@ -439,6 +439,99 @@ a {
   font-size: 0.88rem;
   color: var(--text-secondary);
   line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.pillar-mini-ui {
+  background: rgba(4, 7, 14, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mini-ui-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 6px;
+}
+
+.mini-ui-tag {
+  background: rgba(52, 211, 153, 0.12);
+  color: var(--accent-light);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.mini-ui-status {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.mini-ui-preview-line {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.reader-skeleton-line {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.reader-skeleton-highlight {
+  background: rgba(34, 211, 238, 0.15);
+  border-left: 2px solid var(--accent-cyan);
+  padding: 4px 6px;
+  border-radius: 2px;
+  font-size: 0.7rem;
+  color: #BAE6FD;
+  font-family: monospace;
+}
+
+.mini-code-snippet {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  line-height: 1.45;
+  background: #020408;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #E2E8F0;
+  overflow-x: auto;
+}
+
+.mini-checklist-item {
+  font-size: 0.74rem;
+  color: #CBD5E1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mini-lock-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mini-shield-badge {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  color: #34D399;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
 }
 
 /* ============================================================ */
