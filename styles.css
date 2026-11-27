@@ -1,10 +1,10 @@
 :root {
   --bg-primary: #07080B;
   --bg-secondary: #0D111A;
-  --bg-card: rgba(15, 20, 31, 0.75);
-  --bg-card-hover: rgba(22, 29, 45, 0.85);
+  --bg-card: rgba(15, 20, 31, 0.78);
+  --bg-card-hover: rgba(22, 29, 45, 0.9);
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-medium: rgba(255, 255, 255, 0.15);
+  --border-medium: rgba(255, 255, 255, 0.16);
   --border-accent: rgba(52, 211, 153, 0.4);
   --text-primary: #F8FAFC;
   --text-secondary: #94A3B8;
@@ -83,7 +83,7 @@ a {
   z-index: 100;
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  background: rgba(7, 8, 11, 0.82);
+  background: rgba(7, 8, 11, 0.85);
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -192,9 +192,63 @@ a {
 
 /* Hero Section */
 .hero {
-  padding: 80px 0 64px;
+  padding: 72px 0 64px;
   text-align: center;
   position: relative;
+}
+
+/* Glowing Orbiting Hero Logo Animation (Requested by User) */
+.hero-orbit-stage {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-orbit-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  padding: 2.5px;
+  background: conic-gradient(from 0deg, transparent 0%, rgba(52, 211, 153, 0.95) 24%, rgba(34, 211, 238, 0.8) 46%, transparent 68%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: heroOrbit 3s linear infinite;
+  box-shadow: 0 0 25px rgba(52, 211, 153, 0.35);
+}
+
+@keyframes heroOrbit {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.hero-orbit-card {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  border-radius: 24px;
+  background: #101524;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.hero-orbit-card:hover {
+  transform: scale(1.05);
+}
+
+.hero-orbit-card img {
+  width: 66px;
+  height: 66px;
+  object-fit: contain;
 }
 
 .hero-pill-badge {
@@ -209,7 +263,7 @@ a {
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
 
 .pulse-dot {
@@ -231,7 +285,7 @@ a {
   font-weight: 900;
   line-height: 1.12;
   letter-spacing: -0.035em;
-  max-width: 960px;
+  max-width: 980px;
   margin: 0 auto 22px;
 }
 
@@ -244,12 +298,12 @@ a {
 .hero p.subtitle {
   font-size: clamp(1.05rem, 1.8vw, 1.25rem);
   color: var(--text-secondary);
-  max-width: 760px;
+  max-width: 780px;
   margin: 0 auto 36px;
   font-weight: 400;
 }
 
-/* App Store Badges in Hero */
+/* Store Badges with Perfectly Sized, Non-Clipped Icons */
 .store-badges-wrap {
   display: flex;
   flex-wrap: wrap;
@@ -263,28 +317,29 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 14px;
-  background: #0f141f;
+  background: #0f1422;
   border: 1px solid var(--border-medium);
   border-radius: 14px;
-  padding: 10px 20px;
+  padding: 11px 22px;
   color: #fff;
   cursor: pointer;
   text-align: left;
-  transition: all 0.2s ease;
+  transition: all 0.22s ease;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 
 .store-badge-btn:hover {
   transform: translateY(-2px);
   border-color: var(--accent-light);
-  background: #151c2c;
-  box-shadow: 0 12px 32px rgba(16, 185, 129, 0.2);
+  background: #151d30;
+  box-shadow: 0 12px 32px rgba(16, 185, 129, 0.25);
 }
 
 .store-icon-svg {
   width: 28px;
   height: 28px;
   flex-shrink: 0;
+  overflow: visible;
 }
 
 .store-badge-btn .badge-texts {
@@ -294,7 +349,7 @@ a {
 
 .store-badge-btn .badge-small {
   font-size: 0.68rem;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text-muted);
   font-weight: 600;
@@ -346,7 +401,7 @@ a {
 /* 3D App Showcase Window Mockup */
 .hero-stage-3d {
   margin: 54px auto 0;
-  max-width: 1040px;
+  max-width: 1060px;
   perspective: 1400px;
 }
 
@@ -358,7 +413,7 @@ a {
     0 30px 80px rgba(0, 0, 0, 0.8),
     0 0 50px rgba(16, 185, 129, 0.12);
   overflow: hidden;
-  transform: rotateX(7deg);
+  transform: rotateX(6deg);
   transition: transform 0.5s ease;
 }
 
@@ -579,7 +634,7 @@ section {
 
 .section-header {
   text-align: center;
-  max-width: 740px;
+  max-width: 780px;
   margin: 0 auto 56px;
 }
 
@@ -606,7 +661,7 @@ section {
   font-size: 1.05rem;
 }
 
-/* 3D Features Showcase Grid */
+/* 3D Features Showcase Grid - 10 Core Capabilities */
 .features-3d-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -617,7 +672,7 @@ section {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-xl);
-  padding: 30px 26px;
+  padding: 28px 24px;
   position: relative;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
   display: flex;
@@ -632,40 +687,68 @@ section {
 }
 
 .card-top-icon {
-  width: 52px;
-  height: 52px;
+  width: 50px;
+  height: 50px;
   border-radius: 14px;
   background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(34, 211, 238, 0.1));
   border: 1px solid rgba(52, 211, 153, 0.35);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
-  margin-bottom: 20px;
+  font-size: 1.4rem;
+  margin-bottom: 18px;
   color: var(--accent-light);
 }
 
 .feature-3d-card h3 {
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 700;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .feature-3d-card p {
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
   line-height: 1.6;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   flex: 1;
 }
 
-.feature-visual-preview {
+/* Interactive & Responsive Feature Previews (No Blurry Cropped Photos) */
+.feature-ui-preview {
   border-radius: var(--radius-md);
-  background: rgba(0, 0, 0, 0.35);
+  background: rgba(8, 11, 18, 0.9);
   border: 1px solid var(--border-subtle);
-  padding: 14px;
-  font-size: 0.8rem;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.preview-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.72rem;
   color: var(--text-muted);
+}
+
+.preview-tag {
+  background: rgba(52, 211, 153, 0.15);
+  color: var(--accent-light);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.preview-highlight-box {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #E2E8F0;
 }
 
 /* Interactive Pricing Section */
