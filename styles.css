@@ -545,44 +545,29 @@ img {
   align-items: center;
 }
 
-/* Atmospheric Emerald & Cyan Radial Neon Glow */
+/* Atmospheric Emerald & Cyan Radial Neon Glow (Soft, Diffuse, Cinematic) */
 .hero-glow-back {
   position: absolute;
-  top: 5%;
-  right: 5%;
-  width: 90%;
-  height: 85%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 105%;
+  height: 95%;
   background: 
-    radial-gradient(circle at 65% 40%, rgba(16, 185, 129, 0.45) 0%, rgba(34, 211, 238, 0.22) 35%, rgba(16, 185, 129, 0.08) 60%, transparent 75%),
-    radial-gradient(circle at 35% 65%, rgba(16, 185, 129, 0.22) 0%, transparent 55%);
-  filter: blur(52px);
+    radial-gradient(ellipse at 50% 45%, rgba(16, 185, 129, 0.45) 0%, rgba(34, 211, 238, 0.20) 38%, rgba(16, 185, 129, 0.05) 60%, transparent 75%);
+  filter: blur(55px);
   pointer-events: none;
   z-index: 0;
-  opacity: 0.9;
-}
-
-/* Curved Neon Light Streak Arc matching the mockup */
-.hero-glow-arc {
-  position: absolute;
-  top: -8%;
-  right: 4%;
-  width: 380px;
-  height: 380px;
-  border-radius: 50%;
-  border: 2px solid rgba(52, 211, 153, 0.45);
-  box-shadow: 0 0 25px rgba(16, 185, 129, 0.6), inset 0 0 20px rgba(16, 185, 129, 0.3);
-  clip-path: polygon(30% 0%, 100% 0%, 100% 75%, 30% 75%);
-  pointer-events: none;
-  z-index: 1;
+  opacity: 0.95;
 }
 
 /* Contact Floor Shadow Underneath Laptop & Phone */
 .hero-device-shadow {
   position: absolute;
-  bottom: 2%;
-  left: 6%;
+  bottom: 0;
+  left: 4%;
   right: 4%;
-  height: 40px;
+  height: 35px;
   background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.75) 45%, rgba(16, 185, 129, 0.15) 70%, transparent 85%);
   filter: blur(14px);
   z-index: 1;
@@ -598,7 +583,7 @@ img {
   display: block;
   filter: 
     drop-shadow(0 25px 35px rgba(0, 0, 0, 0.88))
-    drop-shadow(0 0 38px rgba(16, 185, 129, 0.35));
+    drop-shadow(0 0 35px rgba(16, 185, 129, 0.32));
   transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
@@ -1106,10 +1091,41 @@ img {
 /* ============================================================
    RESPONSIVE MEDIA QUERIES
    ============================================================ */
-@media (max-width: 992px) {
+/* Half-screen desktop & tablet viewports (769px to 1080px) */
+@media (max-width: 1080px) and (min-width: 769px) {
+  .hero-grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 28px;
+    align-items: center;
+  }
+  .hero-headline {
+    font-size: clamp(2rem, 3.2vw, 2.7rem);
+  }
+  .nav-pills {
+    gap: 3px;
+  }
+  .nav-pill {
+    padding: 5px 10px;
+    font-size: 0.80rem;
+    gap: 5px;
+  }
+  .nav-pill .pill-icon {
+    width: 13px;
+    height: 13px;
+  }
+  .hero-subheadline {
+    font-size: 0.95rem;
+  }
+  .hero-trust-row {
+    gap: 14px;
+  }
+}
+
+/* Mobile & compact viewports (<= 768px) */
+@media (max-width: 768px) {
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 45px;
+    gap: 36px;
   }
   .hero-content {
     text-align: center;
@@ -1126,11 +1142,12 @@ img {
   }
   .hero-trust-row {
     justify-content: center;
-    gap: 18px;
+    gap: 16px;
   }
   .hero-visual-col {
-    order: -1;
-    max-width: 540px;
+    /* Natural reading order: headline & CTAs first, then laptop showcase */
+    order: 0;
+    max-width: 520px;
     margin: 0 auto;
   }
   .nav-pills {
