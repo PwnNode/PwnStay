@@ -10,17 +10,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=9.0" />
+  <link rel="stylesheet" href="./styles.css?v=10.0" />
 </head>
-<body>
+<body class="theme-mint">
 
   <!-- Ambient Glowing Mesh & Blueprint Grid Overlay -->
   <div class="bg-ambient"></div>
   <div class="grid-overlay"></div>
 
-  <!-- 1. Header (Navbar) -->
+  <!-- 1. Header (Floating Mint Pill Navbar) -->
   <header class="navbar">
-    <div class="container nav-inner">
+    <div class="nav-inner">
       <div class="nav-left">
         <a href="#top" class="brand">
           <div class="brand-icon-wrap">
@@ -98,18 +98,14 @@
             <div class="hero-badge">
               <span class="badge-icon">🎓</span>
               <span>Dedicated Academic Study Ecosystem</span>
-              <span class="badge-sparkle">✨</span>
+              <span class="badge-sparkle">✦</span>
             </div>
             
             <h1 class="hero-headline">
-              Turn Your Phone &amp; Laptop<br />
+              Turn Your<br />
+              <span class="text-emerald">Phone &amp; Laptop</span><br />
               Into a Dedicated<br />
-              <span class="highlight-workstation">
-                Study Workstation
-                <svg class="workstation-brush" viewBox="0 0 280 20" fill="none" preserveAspectRatio="none">
-                  <path d="M4 14C75 3 205 3 276 13" stroke="#10B981" stroke-width="4.5" stroke-linecap="round"/>
-                </svg>
-              </span>
+              <span class="workstation-pill">Study Workstation</span>
             </h1>
             
             <p class="hero-subheadline">
@@ -132,67 +128,82 @@
               </a>
             </div>
 
-            <!-- 4 Trust Badges matching mockup bottom row -->
-            <div class="hero-trust-row">
-              <div class="trust-item">
-                <div class="trust-icon-box">
+            <!-- 4 Trust Badges in floating white cards matching mockup -->
+            <div class="hero-trust-cards">
+              <div class="trust-card">
+                <div class="trust-card-icon icon-windows">
                   <svg viewBox="0 0 24 24" fill="currentColor">
                     <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.949-1.8" />
                   </svg>
                 </div>
-                <div class="trust-text">
-                  <span class="trust-title">Windows</span>
-                  <span class="trust-sub">Desktop</span>
-                </div>
+                <span class="trust-card-title">Windows</span>
+                <span class="trust-card-sub">Desktop</span>
               </div>
 
-              <div class="trust-item">
-                <div class="trust-icon-box">
+              <div class="trust-card">
+                <div class="trust-card-icon icon-android">
                   <svg viewBox="0 0 24 24" fill="currentColor">
                     <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.4116 13.8533 8.087 12 8.087c-1.8534 0-3.5903.3246-5.1368.8627L4.8409 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396" />
                   </svg>
                 </div>
-                <div class="trust-text">
-                  <span class="trust-title">Android</span>
-                  <span class="trust-sub">Mobile</span>
-                </div>
+                <span class="trust-card-title">Android</span>
+                <span class="trust-card-sub">Mobile</span>
               </div>
 
-              <div class="trust-item">
-                <div class="trust-icon-box">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <div class="trust-card">
+                <div class="trust-card-icon icon-offline">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
                     <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
                     <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
                     <line x1="12" y1="20" x2="12.01" y2="20"></line>
                   </svg>
                 </div>
-                <div class="trust-text">
-                  <span class="trust-title">Offline</span>
-                  <span class="trust-sub">First</span>
-                </div>
+                <span class="trust-card-title">Offline</span>
+                <span class="trust-card-sub">First</span>
               </div>
 
-              <div class="trust-item">
-                <div class="trust-icon-box">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <div class="trust-card">
+                <div class="trust-card-icon icon-secure">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
                     <path d="m9 12 2 2 4-4"></path>
                   </svg>
                 </div>
-                <div class="trust-text">
-                  <span class="trust-title">Private</span>
-                  <span class="trust-sub">&amp; Secure</span>
-                </div>
+                <span class="trust-card-title">Private</span>
+                <span class="trust-card-sub">&amp; Secure</span>
               </div>
             </div>
           </div>
 
-          <!-- Right Column: 3D Laptop & Smartphone Showcase -->
+          <!-- Right Column: 3D Laptop & Smartphone Showcase with Floating Bubbles -->
           <div class="hero-visual-col">
             <div class="hero-device-stage">
+              
+              <!-- Floating 3D Bubbles matching reference -->
+              <div class="floating-bubble bubble-cap" title="Academic Study">
+                <div class="bubble-glass">
+                  <span class="bubble-emoji">🎓</span>
+                </div>
+              </div>
+
+              <div class="floating-bubble bubble-pdf" title="Instant PDF Notes">
+                <div class="bubble-glass">
+                  <div class="bubble-pdf-box">
+                    <span class="pdf-tag">PDF</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="floating-bubble bubble-video" title="Lecture Player">
+                <div class="bubble-glass">
+                  <div class="bubble-play-icon">▶</div>
+                </div>
+              </div>
+
+              <!-- Atmospheric Mint Glow Dais & Floor Shadow -->
               <div class="hero-glow-back"></div>
-              <img src="./assets/pwnstay_devices_v2.png?v=9.0" alt="PwnStay Student Hub Workstation on Laptop and Phone" class="hero-device-img" width="1024" height="682" />
+              <img src="./assets/pwnstay_devices_v2.png?v=10.0" alt="PwnStay Student Hub Workstation on Laptop and Phone" class="hero-device-img" width="1024" height="682" />
               <div class="hero-device-shadow"></div>
             </div>
           </div>
@@ -201,14 +212,17 @@
       </div>
     </section>
 
-    <!-- 3. Feature Blocks (6 Core Features with Desk Visuals) -->
+    <!-- 3. Feature Blocks (Powerful Features with 3D Glass Cards) -->
     <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">Core Features</span>
-          <h2 class="section-title">Everything Needed for Deep Academic Focus</h2>
+          <div class="section-title-wrap">
+            <span class="dec-line"></span>
+            <h2 class="section-title">Powerful Features</h2>
+            <span class="dec-line"></span>
+          </div>
           <p class="section-desc">
-            Carefully crafted study tools engineered to help students build consistent study habits and achieve top exam results.
+            Everything you need for a focused and productive study experience.
           </p>
         </div>
 
@@ -230,6 +244,7 @@
             <div class="feature-media-preview">
               <img src="./assets/card_focus_lock.jpg" alt="PwnStay Focus Lock System" loading="lazy" />
             </div>
+            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
           </div>
 
           <!-- Feature 2: Study Files -->
@@ -249,6 +264,7 @@
             <div class="feature-media-preview">
               <img src="./assets/card_study_files.jpg" alt="PwnStay Study Files Explorer" loading="lazy" />
             </div>
+            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
           </div>
 
           <!-- Feature 3: Notes & Code Cards -->
@@ -268,6 +284,7 @@
             <div class="feature-media-preview">
               <img src="./assets/card_notes_code.jpg" alt="PwnStay Notes and Code Cards Studio" loading="lazy" />
             </div>
+            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
           </div>
 
           <!-- Feature 4: Planner -->
@@ -287,6 +304,7 @@
             <div class="feature-media-preview">
               <img src="./assets/card_planner.jpg" alt="PwnStay Exam Routine Planner" loading="lazy" />
             </div>
+            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
           </div>
 
           <!-- Feature 5: Lecture Player -->
@@ -306,6 +324,7 @@
             <div class="feature-media-preview">
               <img src="./assets/card_lecture_player.jpg" alt="PwnStay Distraction-free Lecture Player" loading="lazy" />
             </div>
+            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
           </div>
 
           <!-- Feature 6: Reports & Backup -->
@@ -325,11 +344,62 @@
             <div class="feature-media-preview">
               <img src="./assets/card_study_reports.jpg" alt="PwnStay Study Hours Reports and Cloud Backup" loading="lazy" />
             </div>
+            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
           </div>
         </div>
 
         <div class="hydration-note">
           💧 <strong>Daily Wellness:</strong> Gentle hydration reminders and ergonomic break alerts to maintain high study stamina during marathon sessions.
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose PwnStay? Section (Matching Mockup) -->
+    <section class="section section-why-choose">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="dec-line"></span>
+            <h2 class="section-title">Why Choose PwnStay?</h2>
+            <span class="dec-line"></span>
+          </div>
+          <p class="section-desc">
+            A smarter way to learn, study and grow.
+          </p>
+        </div>
+
+        <div class="why-choose-grid">
+          <div class="why-pill-card">
+            <div class="why-pill-icon icon-rocket">🚀</div>
+            <div class="why-pill-text">
+              <span class="why-pill-title">Boost Productivity</span>
+              <span class="why-pill-sub">Deep focus study blocks</span>
+            </div>
+          </div>
+
+          <div class="why-pill-card">
+            <div class="why-pill-icon icon-shield">🛡️</div>
+            <div class="why-pill-text">
+              <span class="why-pill-title">Keep Your Data Secure</span>
+              <span class="why-pill-sub">Zero cloud tracking</span>
+            </div>
+          </div>
+
+          <div class="why-pill-card">
+            <div class="why-pill-icon icon-zap">⚡</div>
+            <div class="why-pill-text">
+              <span class="why-pill-title">Lightweight &amp; Fast</span>
+              <span class="why-pill-sub">Instant local offline launch</span>
+            </div>
+          </div>
+
+          <div class="why-pill-card">
+            <div class="why-pill-icon icon-heart">❤️</div>
+            <div class="why-pill-text">
+              <span class="why-pill-title">Simple &amp; Beautiful UI</span>
+              <span class="why-pill-sub">Designed for calm learning</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -464,6 +534,29 @@
             <p class="faq-answer">
               You can cancel anytime by emailing us at pwnstudioteam@gmail.com. If an activation error or double charge occurs, we issue a full refund back to your original payment method within 5 to 7 business days.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Banner CTA (Matching Mockup) -->
+    <section class="section-cta-banner">
+      <div class="container">
+        <div class="cta-banner-card">
+          <div class="cta-banner-visual">
+            <span class="cta-3d-cap">🎓📚</span>
+          </div>
+          <div class="cta-banner-text">
+            <h3 class="cta-banner-title">Start Your Smart Study Journey Today!</h3>
+            <p class="cta-banner-desc">Download PwnStay and take control of your study life.</p>
+          </div>
+          <div class="cta-banner-action">
+            <a href="#pricing" class="btn-banner-download">
+              <svg viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
+              </svg>
+              <span>Download Now</span>
+            </a>
           </div>
         </div>
       </div>
