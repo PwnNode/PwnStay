@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=5.0" />
+  <link rel="stylesheet" href="./styles.css?v=6.0" />
 </head>
 <body>
 
@@ -21,50 +21,182 @@
   <!-- 1. Header (Navbar) -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <div class="brand-icon-wrap">
-          <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
-        </div>
-        <span>PwnStay</span>
-      </a>
+      <div class="nav-left">
+        <a href="#top" class="brand">
+          <div class="brand-icon-wrap">
+            <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
+          </div>
+          <span>PwnStay</span>
+        </a>
+        <div class="nav-divider"></div>
+      </div>
 
-      <nav class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+      <nav class="nav-pills">
+        <a href="#top" class="nav-pill active">
+          <svg class="pill-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+          </svg>
+          Home
+        </a>
+        <a href="#features" class="nav-pill">
+          <svg class="pill-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd" />
+          </svg>
+          Features
+        </a>
+        <a href="#pricing" class="nav-pill">
+          <svg class="pill-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M17.707 9.293a1 1 0 010 1.414l-7 7a1 1 0 01-1.414 0l-7-7A.997.997 0 012 10V5a3 3 0 013-3h5c.266 0 .52.105.707.293l7 7zM5 6a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" />
+          </svg>
+          Pricing
+        </a>
+        <a href="#faq" class="nav-pill">
+          <svg class="pill-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 10-1-1zm0 8a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd" />
+          </svg>
+          FAQ
+        </a>
+        <a href="about.html" class="nav-pill">
+          <svg class="pill-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd" />
+          </svg>
+          About
+        </a>
+        <a href="contact.html" class="nav-pill">
+          <svg class="pill-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+          </svg>
+          Contact
+        </a>
       </nav>
 
-      <a href="#pricing" class="btn-primary">Get the app</a>
+      <div class="nav-right">
+        <button class="theme-toggle-btn" aria-label="Toggle Night Theme">
+          <svg viewBox="0 0 20 20" fill="currentColor">
+            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+          </svg>
+        </button>
+        <a href="#pricing" class="btn-get-app">
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
+          </svg>
+          Get the App
+        </a>
+      </div>
     </div>
   </header>
 
-  <!-- 2. Hero Section -->
+  <!-- 2. Hero Section (Split 2-Column Exact Mockup) -->
   <main id="top">
     <section class="hero-section">
-      <div class="container">
-        <div class="hero-pill">
-          <span>✦ Dedicated Academic Study Ecosystem</span>
-        </div>
-        
-        <h1 class="hero-headline">
-          Turn Your Phone &amp; Laptop Into a <br class="desktop-break" />
-          <span class="gradient-text">Dedicated Study Workstation</span>
-        </h1>
-        
-        <p class="hero-subheadline">
-          PwnStay transforms your everyday devices into a distraction-free study instrument. It silences digital noise during study hours while organizing your textbooks, notes, timetable, and revision reports in one unified desk view.
-        </p>
+      <div class="container hero-container">
+        <div class="hero-grid">
+          
+          <!-- Left Column: Typography, CTAs & Platform Trust Badges -->
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="badge-icon">🎓</span>
+              <span>Dedicated Academic Study Ecosystem</span>
+              <span class="badge-sparkle">✨</span>
+            </div>
+            
+            <h1 class="hero-headline">
+              Turn Your Phone &amp; Laptop<br />
+              Into a Dedicated<br />
+              <span class="highlight-workstation">
+                Study Workstation
+                <svg class="workstation-brush" viewBox="0 0 280 20" fill="none" preserveAspectRatio="none">
+                  <path d="M4 14C75 3 205 3 276 13" stroke="#10B981" stroke-width="4.5" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+            
+            <p class="hero-subheadline">
+              PwnStay transforms your everyday devices into a distraction-free study instrument. Organize your lectures, notes, PDFs, timetable, and revision reports — all in one place.
+            </p>
 
-        <div class="hero-cta-wrap">
-          <a href="#pricing" class="btn-primary">Explore Plans &amp; Get Started</a>
-          <a href="#features" class="btn-secondary">Discover 6 Core Features</a>
-        </div>
+            <div class="hero-cta-group">
+              <a href="#pricing" class="btn-cta-download">
+                <svg viewBox="0 0 20 20" fill="currentColor">
+                  <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
+                </svg>
+                <span>Download PwnStay</span>
+              </a>
 
-        <p class="hero-notice-line">
-          <span>💻 Windows Desktop &bull; 📱 Android Mobile</span> &bull; <span>Private, Offline-First &amp; Fast</span>
-        </p>
+              <a href="#features" class="btn-cta-demo">
+                <svg viewBox="0 0 20 20" fill="currentColor">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" />
+                </svg>
+                <span>Watch Demo</span>
+              </a>
+            </div>
+
+            <!-- 4 Trust Badges matching mockup bottom row -->
+            <div class="hero-trust-row">
+              <div class="trust-item">
+                <div class="trust-icon-box">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.949-1.8" />
+                  </svg>
+                </div>
+                <div class="trust-text">
+                  <span class="trust-title">Windows</span>
+                  <span class="trust-sub">Desktop</span>
+                </div>
+              </div>
+
+              <div class="trust-item">
+                <div class="trust-icon-box">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.4116 13.8533 8.087 12 8.087c-1.8534 0-3.5903.3246-5.1368.8627L4.8409 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396" />
+                  </svg>
+                </div>
+                <div class="trust-text">
+                  <span class="trust-title">Android</span>
+                  <span class="trust-sub">Mobile</span>
+                </div>
+              </div>
+
+              <div class="trust-item">
+                <div class="trust-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                    <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                    <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                  </svg>
+                </div>
+                <div class="trust-text">
+                  <span class="trust-title">Offline</span>
+                  <span class="trust-sub">First</span>
+                </div>
+              </div>
+
+              <div class="trust-item">
+                <div class="trust-icon-box">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </div>
+                <div class="trust-text">
+                  <span class="trust-title">Private</span>
+                  <span class="trust-sub">&amp; Secure</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 3D Laptop & Smartphone Showcase -->
+          <div class="hero-visual-col">
+            <div class="hero-device-stage">
+              <div class="hero-glow-back"></div>
+              <img src="./assets/hero_devices.png" alt="PwnStay Student Hub Workstation on Laptop and Phone" class="hero-device-img" width="644" height="511" />
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
 
