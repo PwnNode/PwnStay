@@ -743,59 +743,62 @@ body.theme-dark .ambient-wave-svg {
 .floating-bubble {
   position: absolute;
   z-index: 4;
-  filter: drop-shadow(0 10px 20px rgba(16, 185, 129, 0.25));
   animation: bubbleFloat 4.5s ease-in-out infinite;
+  pointer-events: auto;
+  cursor: pointer;
 }
 
 .bubble-cap {
-  top: -15px;
-  left: 8%;
+  top: -12px;
+  left: 12%;
   animation-delay: 0s;
 }
 
 .bubble-pdf {
-  top: -30px;
-  left: 45%;
+  top: -32px;
+  left: 52%;
   animation-delay: 1.5s;
 }
 
 .bubble-video {
-  top: -15px;
-  right: 10%;
+  top: -10px;
+  right: 12%;
   animation-delay: 3s;
 }
 
-.bubble-glass {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: var(--bg-card-solid);
-  backdrop-filter: blur(12px);
-  border: 2px solid rgba(255, 255, 255, 0.8);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), inset 0 2px 6px rgba(255, 255, 255, 0.8);
+.bubble-glass-plate {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: transform 0.3s ease;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease;
 }
 
-.bubble-glass:hover {
-  transform: scale(1.1);
+body.theme-mint .bubble-glass-plate {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 14px 30px rgba(16, 185, 129, 0.16), inset 0 2px 4px rgba(255, 255, 255, 0.95);
 }
 
-.bubble-cap .bubble-glass {
-  background: linear-gradient(135deg, rgba(167, 243, 208, 0.85), rgba(255, 255, 255, 0.95));
-  border-color: rgba(52, 211, 153, 0.5);
+body.theme-dark .bubble-glass-plate {
+  background: rgba(17, 24, 39, 0.78);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.20);
 }
 
-.bubble-pdf .bubble-glass {
-  background: linear-gradient(135deg, rgba(254, 202, 202, 0.85), rgba(255, 255, 255, 0.95));
-  border-color: rgba(248, 113, 113, 0.5);
+body.theme-classic .bubble-glass-plate {
+  background: rgba(13, 18, 30, 0.80);
+  border: 1.5px solid rgba(52, 211, 153, 0.35);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.65), inset 0 1px 1px rgba(52, 211, 153, 0.25);
 }
 
-.bubble-video .bubble-glass {
-  background: linear-gradient(135deg, rgba(186, 230, 253, 0.85), rgba(255, 255, 255, 0.95));
-  border-color: rgba(56, 189, 248, 0.5);
+.floating-bubble:hover .bubble-glass-plate {
+  transform: scale(1.15) translateY(-3px);
+  box-shadow: 0 20px 40px rgba(16, 185, 129, 0.25);
 }
 
 .bubble-emoji {
