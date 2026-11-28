@@ -5,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PwnStay — Turn Your Phone &amp; Laptop Into a Dedicated Study Workstation</title>
   <meta name="description" content="PwnStay turns your phone and laptop into a dedicated academic study workstation. Silence digital distractions and organize your textbooks, notes, timetable, and revision reports in one unified desk view." />
-  <link rel="icon" type="image/png" href="./assets/pwnstay_logo.png" />
+  <link rel="icon" type="image/png" href="./assets/pwnstay_logo.png?v=12.0" />
   <link rel="shortcut icon" href="./assets/pwnstay.ico" />
+  <link rel="preload" as="image" href="./assets/pwnstay_devices_v2.png?v=12.0" fetchpriority="high" />
+  <link rel="preload" as="image" href="./assets/pwnstay_logo.png?v=12.0" />
+  <link rel="preload" as="image" href="./assets/icon_folder_3d.png?v=12.0" />
+  <link rel="preload" as="image" href="./assets/icon_cloud_3d.png?v=12.0" />
+  <link rel="preload" as="image" href="./assets/icon_books_cap_3d.png?v=12.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=11.0" />
+  <link rel="stylesheet" href="./styles.css?v=12.0" />
 </head>
 <body class="theme-mint">
 
@@ -24,7 +29,7 @@
       <div class="nav-left">
         <a href="#top" class="brand">
           <div class="brand-icon-wrap">
-            <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
+            <img src="./assets/pwnstay_logo.png?v=12.0" alt="PwnStay Logo" width="24" height="24" decoding="async" onerror="this.onerror=null;this.src='./assets/pwnstay.ico';" />
           </div>
           <span>PwnStay</span>
         </a>
@@ -180,30 +185,22 @@
           <div class="hero-visual-col">
             <div class="hero-device-stage">
               
-              <!-- Floating 3D Bubbles matching reference -->
+              <!-- Floating 3D Graphic Badges matching reference -->
               <div class="floating-bubble bubble-cap" title="Academic Study">
-                <div class="bubble-glass">
-                  <span class="bubble-emoji">🎓</span>
-                </div>
+                <img src="./assets/floating_cap_3d.png?v=12.0" alt="3D Academic Cap" width="56" height="56" decoding="async" />
               </div>
 
               <div class="floating-bubble bubble-pdf" title="Instant PDF Notes">
-                <div class="bubble-glass">
-                  <div class="bubble-pdf-box">
-                    <span class="pdf-tag">PDF</span>
-                  </div>
-                </div>
+                <img src="./assets/floating_pdf_3d.png?v=12.0" alt="3D PDF Notes" width="48" height="48" decoding="async" />
               </div>
 
               <div class="floating-bubble bubble-video" title="Lecture Player">
-                <div class="bubble-glass">
-                  <div class="bubble-play-icon">▶</div>
-                </div>
+                <img src="./assets/floating_play_3d.png?v=12.0" alt="3D Video Player" width="48" height="48" decoding="async" />
               </div>
 
               <!-- Atmospheric Mint Glow Dais & Floor Shadow -->
               <div class="hero-glow-back"></div>
-              <img src="./assets/pwnstay_devices_v2.png?v=11.0" alt="PwnStay Student Hub Workstation on Laptop and Phone" class="hero-device-img" width="1024" height="682" />
+              <img src="./assets/pwnstay_devices_v2.png?v=12.0" alt="PwnStay Student Hub Workstation on Laptop and Phone" class="hero-device-img" width="1024" height="682" fetchpriority="high" decoding="async" />
               <div class="hero-device-shadow"></div>
             </div>
           </div>
@@ -226,125 +223,50 @@
           </p>
         </div>
 
-        <div class="features-grid">
-          <!-- Feature 1: Focus Lock -->
-          <div class="feature-card">
-            <div>
-              <div class="feature-top">
-                <div class="feature-title-wrap">
-                  <span class="feature-icon">🔒</span>
-                  <h3 class="feature-title">Focus Lock</h3>
-                </div>
-                <span class="feature-badge free">Free / Pro</span>
-              </div>
-              <p class="feature-sentence">
-                Silences digital distractions during study sessions. Free up to 60 minutes, Pro from 1 to 24 hours.
-              </p>
+        <div class="features-grid-3">
+          <!-- Card 1: File Explorer -->
+          <div class="feature-card-v2">
+            <div class="feature-card-badge folder-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
             </div>
-            <div class="feature-media-preview">
-              <img src="./assets/card_focus_lock.jpg" alt="PwnStay Focus Lock System" loading="lazy" />
+            <div class="feature-card-body">
+              <h3 class="feature-card-title">File Explorer</h3>
+              <p class="feature-card-desc">Browse and manage your files with ease.</p>
+              <a href="#pricing" class="feature-card-link">Explore More &rarr;</a>
             </div>
-            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
+            <div class="feature-card-3d">
+              <img src="./assets/icon_folder_3d.png?v=12.0" alt="3D File Explorer Folder" width="60" height="65" loading="lazy" decoding="async" />
+            </div>
           </div>
 
-          <!-- Feature 2: Study Files -->
-          <div class="feature-card">
-            <div>
-              <div class="feature-top">
-                <div class="feature-title-wrap">
-                  <span class="feature-icon">📁</span>
-                  <h3 class="feature-title">Study Files</h3>
-                </div>
-                <span class="feature-badge free">Free / Pro</span>
-              </div>
-              <p class="feature-sentence">
-                Subject vaults, local PDF reader, and media viewer with zero cloud uploads. Free limited, Pro unlimited.
-              </p>
+          <!-- Card 2: Pwndrive Cloud -->
+          <div class="feature-card-v2">
+            <div class="feature-card-badge cloud-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
             </div>
-            <div class="feature-media-preview">
-              <img src="./assets/card_study_files.jpg" alt="PwnStay Study Files Explorer" loading="lazy" />
+            <div class="feature-card-body">
+              <h3 class="feature-card-title">Pwndrive Cloud</h3>
+              <p class="feature-card-desc">Access your cloud data powered by Telegram.</p>
+              <a href="#pricing" class="feature-card-link">Explore More &rarr;</a>
             </div>
-            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
+            <div class="feature-card-3d">
+              <img src="./assets/icon_cloud_3d.png?v=12.0" alt="3D Pwndrive Cloud" width="62" height="65" loading="lazy" decoding="async" />
+            </div>
           </div>
 
-          <!-- Feature 3: Notes & Code Cards -->
-          <div class="feature-card">
-            <div>
-              <div class="feature-top">
-                <div class="feature-title-wrap">
-                  <span class="feature-icon">📝</span>
-                  <h3 class="feature-title">Notes &amp; Code Cards</h3>
-                </div>
-                <span class="feature-badge pro">Pro</span>
-              </div>
-              <p class="feature-sentence">
-                Lecture notes, formula cheat sheets, and syntax-highlighted code cards with 1-click PDF export.
-              </p>
+          <!-- Card 3: Student Data Management -->
+          <div class="feature-card-v2">
+            <div class="feature-card-badge students-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
             </div>
-            <div class="feature-media-preview">
-              <img src="./assets/card_notes_code.jpg" alt="PwnStay Notes and Code Cards Studio" loading="lazy" />
+            <div class="feature-card-body">
+              <h3 class="feature-card-title">Student Data Management</h3>
+              <p class="feature-card-desc">Manage students, studies and more efficiently.</p>
+              <a href="#pricing" class="feature-card-link">Explore More &rarr;</a>
             </div>
-            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
-          </div>
-
-          <!-- Feature 4: Planner -->
-          <div class="feature-card">
-            <div>
-              <div class="feature-top">
-                <div class="feature-title-wrap">
-                  <span class="feature-icon">📅</span>
-                  <h3 class="feature-title">Planner</h3>
-                </div>
-                <span class="feature-badge free">Free</span>
-              </div>
-              <p class="feature-sentence">
-                Exam countdown timers, weekly timetable schedules, and automated revision reminders.
-              </p>
+            <div class="feature-card-3d">
+              <img src="./assets/icon_books_cap_3d.png?v=12.0" alt="3D Student Data Management" width="68" height="80" loading="lazy" decoding="async" />
             </div>
-            <div class="feature-media-preview">
-              <img src="./assets/card_planner.jpg" alt="PwnStay Exam Routine Planner" loading="lazy" />
-            </div>
-            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
-          </div>
-
-          <!-- Feature 5: Lecture Player -->
-          <div class="feature-card">
-            <div>
-              <div class="feature-top">
-                <div class="feature-title-wrap">
-                  <span class="feature-icon">▶️</span>
-                  <h3 class="feature-title">Lecture Player</h3>
-                </div>
-                <span class="feature-badge free">Free</span>
-              </div>
-              <p class="feature-sentence">
-                Distraction-free YouTube academic lecture playlists without addictive feeds or algorithm traps.
-              </p>
-            </div>
-            <div class="feature-media-preview">
-              <img src="./assets/card_lecture_player.jpg" alt="PwnStay Distraction-free Lecture Player" loading="lazy" />
-            </div>
-            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
-          </div>
-
-          <!-- Feature 6: Reports & Backup -->
-          <div class="feature-card">
-            <div>
-              <div class="feature-top">
-                <div class="feature-title-wrap">
-                  <span class="feature-icon">📊</span>
-                  <h3 class="feature-title">Reports &amp; Backup</h3>
-                </div>
-                <span class="feature-badge pro">Pro</span>
-              </div>
-              <p class="feature-sentence">
-                Study hours analytics, printable PDF progress reports, and secure Google Drive cloud backup.
-              </p>
-            </div>
-            <div class="feature-media-preview">
-              <img src="./assets/card_study_reports.jpg" alt="PwnStay Study Hours Reports and Cloud Backup" loading="lazy" />
-            </div>
-            <a href="#pricing" class="feature-explore-link">Explore More &rarr;</a>
           </div>
         </div>
 
@@ -368,37 +290,25 @@
           </p>
         </div>
 
-        <div class="why-choose-grid">
-          <div class="why-pill-card">
-            <div class="why-pill-icon icon-rocket">🚀</div>
-            <div class="why-pill-text">
-              <span class="why-pill-title">Boost Productivity</span>
-              <span class="why-pill-sub">Deep focus study blocks</span>
-            </div>
+        <div class="why-choose-pills">
+          <div class="why-pill">
+            <span class="why-pill-icon">🚀</span>
+            <span class="why-pill-text">Boost Productivity</span>
           </div>
 
-          <div class="why-pill-card">
-            <div class="why-pill-icon icon-shield">🛡️</div>
-            <div class="why-pill-text">
-              <span class="why-pill-title">Keep Your Data Secure</span>
-              <span class="why-pill-sub">Zero cloud tracking</span>
-            </div>
+          <div class="why-pill">
+            <span class="why-pill-icon">🛡️</span>
+            <span class="why-pill-text">Keep Your Data Secure</span>
           </div>
 
-          <div class="why-pill-card">
-            <div class="why-pill-icon icon-zap">⚡</div>
-            <div class="why-pill-text">
-              <span class="why-pill-title">Lightweight &amp; Fast</span>
-              <span class="why-pill-sub">Instant local offline launch</span>
-            </div>
+          <div class="why-pill">
+            <span class="why-pill-icon">⚡</span>
+            <span class="why-pill-text">Lightweight &amp; Fast</span>
           </div>
 
-          <div class="why-pill-card">
-            <div class="why-pill-icon icon-heart">❤️</div>
-            <div class="why-pill-text">
-              <span class="why-pill-title">Simple &amp; Beautiful UI</span>
-              <span class="why-pill-sub">Designed for calm learning</span>
-            </div>
+          <div class="why-pill">
+            <span class="why-pill-icon">❤️</span>
+            <span class="why-pill-text">Simple &amp; Beautiful UI</span>
           </div>
         </div>
       </div>
@@ -544,7 +454,7 @@
       <div class="container">
         <div class="cta-banner-card">
           <div class="cta-banner-visual">
-            <span class="cta-3d-cap">🎓📚</span>
+            <img src="./assets/banner_books_cap_3d.png?v=12.0" alt="Academic Graduation Cap &amp; Books" class="cta-banner-3d-img" width="95" height="80" decoding="async" />
           </div>
           <div class="cta-banner-text">
             <h3 class="cta-banner-title">Start Your Smart Study Journey Today!</h3>
@@ -570,7 +480,7 @@
         <div class="footer-brand-col">
           <div class="brand">
             <div class="brand-icon-wrap">
-              <img src="./assets/pwnstay_logo.png" alt="PwnStay" />
+              <img src="./assets/pwnstay_logo.png?v=12.0" alt="PwnStay" width="24" height="24" decoding="async" onerror="this.onerror=null;this.src='./assets/pwnstay.ico';" />
             </div>
             <span>PwnStay</span>
           </div>
