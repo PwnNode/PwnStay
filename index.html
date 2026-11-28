@@ -1,20 +1,24 @@
 ﻿<!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PwnStay — विद्यार्थियों के लिए फ़ोकस और स्टडी ऐप</title>
-  <meta name="description" content="PwnStay पढ़ाई के समय ध्यान भटकाने वाली चीज़ें बंद करता है और नोट्स, स्टडी फ़ाइलें, टाइमटेबल व रिपोर्ट एक जगह रखता है।" />
+  <title>PwnStay — Turn Your Phone &amp; Laptop Into a Dedicated Study Workstation</title>
+  <meta name="description" content="PwnStay turns your phone and laptop into a dedicated academic study workstation. Silence digital distractions and organize your textbooks, notes, timetable, and revision reports in one unified desk view." />
   <link rel="icon" type="image/png" href="./assets/pwnstay_logo.png" />
   <link rel="shortcut icon" href="./assets/pwnstay.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=4.1" />
+  <link rel="stylesheet" href="./styles.css?v=5.0" />
 </head>
 <body>
 
-  <!-- 1. हेडर -->
+  <!-- Ambient Glowing Mesh & Blueprint Grid Overlay -->
+  <div class="bg-ambient"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- 1. Header (Navbar) -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
@@ -28,6 +32,7 @@
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
+        <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
       </nav>
 
@@ -35,42 +40,47 @@
     </div>
   </header>
 
-  <!-- 2. हीरो सेक्शन -->
+  <!-- 2. Hero Section -->
   <main id="top">
     <section class="hero-section">
       <div class="container">
         <div class="hero-pill">
-          <span>शांत व एकाग्र अध्ययन वातावरण</span>
+          <span>✦ Dedicated Academic Study Ecosystem</span>
         </div>
-        <h1 class="hero-headline">विद्यार्थियों के लिए फ़ोकस और स्टडी ऐप</h1>
+        
+        <h1 class="hero-headline">
+          Turn Your Phone &amp; Laptop Into a <br class="desktop-break" />
+          <span class="gradient-text">Dedicated Study Workstation</span>
+        </h1>
+        
         <p class="hero-subheadline">
-          PwnStay पढ़ाई के समय ध्यान भटकाने वाली चीज़ें बंद करता है और नोट्स, स्टडी फ़ाइलें, टाइमटेबल व रिपोर्ट एक जगह रखता है।
+          PwnStay transforms your everyday devices into a distraction-free study instrument. It silences digital noise during study hours while organizing your textbooks, notes, timetable, and revision reports in one unified desk view.
         </p>
 
         <div class="hero-cta-wrap">
-          <a href="#pricing" class="btn-primary">प्लान देखें और शुरू करें</a>
-          <a href="#features" class="btn-secondary">फ़ीचर्स जानें</a>
+          <a href="#pricing" class="btn-primary">Explore Plans &amp; Get Started</a>
+          <a href="#features" class="btn-secondary">Discover 6 Core Features</a>
         </div>
 
         <p class="hero-notice-line">
-          Windows और Android के लिए उपलब्ध &bull; सरल, तेज़ और सुरक्षित
+          <span>💻 Windows Desktop &bull; 📱 Android Mobile</span> &bull; <span>Private, Offline-First &amp; Fast</span>
         </p>
       </div>
     </section>
 
-    <!-- 3. फ़ीचर ब्लॉक (6 मुख्य फ़ीचर्स) -->
+    <!-- 3. Feature Blocks (6 Core Features with Desk Visuals) -->
     <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">फ़ीचर्स</span>
-          <h2 class="section-title">पढ़ाई के लिए ज़रूरी हर टूल एक जगह</h2>
+          <span class="section-tag">Core Features</span>
+          <h2 class="section-title">Everything Needed for Deep Academic Focus</h2>
           <p class="section-desc">
-            विद्यार्थियों की दैनिक अध्ययन दिनचर्या को व्यवस्थित और शांत बनाने के लिए तैयार किए गए 6 मुख्य फ़ीचर्स।
+            Carefully crafted study tools engineered to help students build consistent study habits and achieve top exam results.
           </p>
         </div>
 
         <div class="features-grid">
-          <!-- फ़ीचर 1: Focus Lock -->
+          <!-- Feature 1: Focus Lock -->
           <div class="feature-card">
             <div>
               <div class="feature-top">
@@ -81,7 +91,7 @@
                 <span class="feature-badge free">Free / Pro</span>
               </div>
               <p class="feature-sentence">
-                पढ़ाई के समय ध्यान भटकाने वाली चीज़ें बंद। Free में 60 मिनट तक, Pro में 1 से 24 घंटे।
+                Silences digital distractions during study sessions. Free up to 60 minutes, Pro from 1 to 24 hours.
               </p>
             </div>
             <div class="feature-media-preview">
@@ -89,7 +99,7 @@
             </div>
           </div>
 
-          <!-- फ़ीचर 2: Study Files -->
+          <!-- Feature 2: Study Files -->
           <div class="feature-card">
             <div>
               <div class="feature-top">
@@ -100,7 +110,7 @@
                 <span class="feature-badge free">Free / Pro</span>
               </div>
               <p class="feature-sentence">
-                सब्जेक्ट फ़ोल्डर, PDF और मीडिया व्यूअर। Free में सीमित, Pro में अनलिमिटेड।
+                Subject vaults, local PDF reader, and media viewer with zero cloud uploads. Free limited, Pro unlimited.
               </p>
             </div>
             <div class="feature-media-preview">
@@ -108,7 +118,7 @@
             </div>
           </div>
 
-          <!-- फ़ीचर 3: Notes & Code Cards -->
+          <!-- Feature 3: Notes & Code Cards -->
           <div class="feature-card">
             <div>
               <div class="feature-top">
@@ -119,15 +129,15 @@
                 <span class="feature-badge pro">Pro</span>
               </div>
               <p class="feature-sentence">
-                लेक्चर नोट्स, फ़ॉर्मूला शीट और PDF एक्सपोर्ट।
+                Lecture notes, formula cheat sheets, and syntax-highlighted code cards with 1-click PDF export.
               </p>
             </div>
             <div class="feature-media-preview">
-              <img src="./assets/card_notes_code.jpg" alt="PwnStay Notes and Code Cards" loading="lazy" />
+              <img src="./assets/card_notes_code.jpg" alt="PwnStay Notes and Code Cards Studio" loading="lazy" />
             </div>
           </div>
 
-          <!-- फ़ीचर 4: Planner -->
+          <!-- Feature 4: Planner -->
           <div class="feature-card">
             <div>
               <div class="feature-top">
@@ -138,7 +148,7 @@
                 <span class="feature-badge free">Free</span>
               </div>
               <p class="feature-sentence">
-                टाइमटेबल, एग्ज़ाम काउंटडाउन और रिवीज़न रिमाइंडर।
+                Exam countdown timers, weekly timetable schedules, and automated revision reminders.
               </p>
             </div>
             <div class="feature-media-preview">
@@ -146,7 +156,7 @@
             </div>
           </div>
 
-          <!-- फ़ीचर 5: Lecture Player -->
+          <!-- Feature 5: Lecture Player -->
           <div class="feature-card">
             <div>
               <div class="feature-top">
@@ -157,7 +167,7 @@
                 <span class="feature-badge free">Free</span>
               </div>
               <p class="feature-sentence">
-                बिना ध्यान भटकाए यूट्यूब लेक्चर प्लेलिस्ट।
+                Distraction-free YouTube academic lecture playlists without addictive feeds or algorithm traps.
               </p>
             </div>
             <div class="feature-media-preview">
@@ -165,7 +175,7 @@
             </div>
           </div>
 
-          <!-- फ़ीचर 6: Reports & Backup -->
+          <!-- Feature 6: Reports & Backup -->
           <div class="feature-card">
             <div>
               <div class="feature-top">
@@ -176,7 +186,7 @@
                 <span class="feature-badge pro">Pro</span>
               </div>
               <p class="feature-sentence">
-                पढ़ाई के घंटों की PDF रिपोर्ट और Google Drive बैकअप।
+                Study hours analytics, printable PDF progress reports, and secure Google Drive cloud backup.
               </p>
             </div>
             <div class="feature-media-preview">
@@ -186,19 +196,19 @@
         </div>
 
         <div class="hydration-note">
-          💧 <strong>दैनिक स्वास्थ्य:</strong> लंबे अध्ययन सत्रों के दौरान हाइड्रेटेड रहने के लिए पानी पीने व ब्रेक लेने के सौम्य रिमाइंडर्स।
+          💧 <strong>Daily Wellness:</strong> Gentle hydration reminders and ergonomic break alerts to maintain high study stamina during marathon sessions.
         </div>
       </div>
     </section>
 
-    <!-- 4. Pricing (तीन कार्ड्स) -->
+    <!-- 4. Transparent Pricing (3 Cards) -->
     <section id="pricing" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">पारदर्शी मूल्य</span>
-          <h2 class="section-title">सरल और किफ़ायती प्लान</h2>
+          <span class="section-tag">Transparent Pricing</span>
+          <h2 class="section-title">Simple, Affordable Academic Plans</h2>
           <p class="section-desc">
-            पैसा सिर्फ़ Pro फ़ीचर्स के लिए लिया जाता है। यह एक 100% डिजिटल सेवा है—कोई छुपा हुआ शुल्क नहीं।
+            Charges apply solely for advanced Pro digital features. 100% digital software service with zero hidden fees.
           </p>
         </div>
 
@@ -207,119 +217,119 @@
           <div class="pricing-card">
             <div>
               <h3 class="pricing-plan-name">Free</h3>
-              <p class="pricing-plan-desc">बुनियादी अध्ययन दिनचर्या और आवश्यक फ़ोकस टूल्स के लिए।</p>
+              <p class="pricing-plan-desc">Essential study routine and focus tools for daily exam practice.</p>
               <div class="pricing-price">
                 <span>₹0</span>
-                <span class="pricing-period">/ हमेशा के लिए</span>
+                <span class="pricing-period">/ lifetime</span>
               </div>
 
               <ul class="pricing-features-list">
-                <li><span class="check-icon">&#10003;</span> Focus Lock (60 मिनट तक)</li>
-                <li><span class="check-icon">&#10003;</span> स्टडी फ़ाइल्स व्यूअर (सीमित)</li>
-                <li><span class="check-icon">&#10003;</span> टाइमटेबल और एग्ज़ाम काउंटडाउन</li>
-                <li><span class="check-icon">&#10003;</span> ध्यान-मुक्त यूट्यूब लेक्चर प्लेयर</li>
-                <li><span class="check-icon">&#10003;</span> दैनिक अध्ययन टाइमर</li>
+                <li><span class="check-icon">&#10003;</span> Focus Lock (up to 60 minutes)</li>
+                <li><span class="check-icon">&#10003;</span> Local PDF &amp; Study Files Viewer (Limited)</li>
+                <li><span class="check-icon">&#10003;</span> Exam Countdown &amp; Timetable Planner</li>
+                <li><span class="check-icon">&#10003;</span> Distraction-Free YouTube Lecture Player</li>
+                <li><span class="check-icon">&#10003;</span> Daily Study Timer</li>
               </ul>
             </div>
 
-            <a href="contact.html" class="btn-secondary">निःशुल्क इस्तेमाल करें</a>
+            <a href="contact.html" class="btn-secondary">Use Free Tier</a>
           </div>
 
           <!-- Card 2: Pro Monthly -->
           <div class="pricing-card popular">
-            <span class="popular-ribbon">पॉपुलर</span>
+            <span class="popular-ribbon">Most Popular</span>
             <div>
               <h3 class="pricing-plan-name">Pro Monthly</h3>
-              <p class="pricing-plan-desc">गंभीर परीक्षाओं की तैयारी कर रहे विद्यार्थियों के लिए मासिक प्लान।</p>
+              <p class="pricing-plan-desc">For students preparing for upcoming competitive and semester exams.</p>
               <div class="pricing-price">
                 <span>₹49</span>
-                <span class="pricing-period">/ प्रति माह</span>
+                <span class="pricing-period">/ month</span>
               </div>
 
               <ul class="pricing-features-list">
-                <li><span class="check-icon">&#10003;</span> Focus Lock (1 से 24 घंटे तक)</li>
-                <li><span class="check-icon">&#10003;</span> असीमित स्टडी फ़ोल्डर्स व PDF व्यूअर</li>
-                <li><span class="check-icon">&#10003;</span> नोट्स स्टूडियो और कोड कार्ड्स</li>
-                <li><span class="check-icon">&#10003;</span> नोट्स व फ़ॉर्मूला शीट का PDF एक्सपोर्ट</li>
-                <li><span class="check-icon">&#10003;</span> अध्ययन घंटों की विस्तृत PDF रिपोर्ट</li>
-                <li><span class="check-icon">&#10003;</span> सुरक्षित Google Drive ऑटो-बैकअप</li>
+                <li><span class="check-icon">&#10003;</span> Extended Focus Lock (1 to 24 Hours)</li>
+                <li><span class="check-icon">&#10003;</span> Unlimited Subject Vaults &amp; PDF Reader</li>
+                <li><span class="check-icon">&#10003;</span> Notes Studio &amp; Code Cards Editor</li>
+                <li><span class="check-icon">&#10003;</span> 1-Click PDF Notes &amp; Formula Export</li>
+                <li><span class="check-icon">&#10003;</span> Detailed Study Hour Analytics &amp; Reports</li>
+                <li><span class="check-icon">&#10003;</span> User-Controlled Google Drive Auto-Backup</li>
               </ul>
             </div>
 
-            <a href="contact.html?plan=monthly" class="btn-primary">Pro Monthly चुनें (₹49)</a>
+            <a href="contact.html?plan=monthly" class="btn-primary">Choose Pro Monthly (₹49)</a>
           </div>
 
           <!-- Card 3: Pro Annual -->
           <div class="pricing-card">
             <div>
               <h3 class="pricing-plan-name">Pro Annual</h3>
-              <p class="pricing-plan-desc">पूरे शैक्षणिक सत्र के लिए निर्बाध और सबसे किफ़ायती विकल्प।</p>
+              <p class="pricing-plan-desc">Uninterrupted access for the full academic year with the best value.</p>
               <div class="pricing-price">
                 <span>₹559</span>
-                <span class="pricing-period">/ प्रति वर्ष</span>
+                <span class="pricing-period">/ year</span>
               </div>
-              <span class="pricing-discount-badge">5% छूट शामिल</span>
+              <span class="pricing-discount-badge">5% Annual Discount Included</span>
 
               <ul class="pricing-features-list">
-                <li><span class="check-icon">&#10003;</span> सारे Pro Monthly फ़ीचर्स शामिल</li>
-                <li><span class="check-icon">&#10003;</span> पूरे 365 दिनों की निर्बाध वैधता</li>
-                <li><span class="check-icon">&#10003;</span> 5% वार्षिक बचत</li>
-                <li><span class="check-icon">&#10003;</span> प्राथमिक ईमेल सपोर्ट</li>
+                <li><span class="check-icon">&#10003;</span> All Pro Monthly features included</li>
+                <li><span class="check-icon">&#10003;</span> Full 365 days of uninterrupted validity</li>
+                <li><span class="check-icon">&#10003;</span> 5% annual financial savings</li>
+                <li><span class="check-icon">&#10003;</span> Priority email customer support</li>
               </ul>
             </div>
 
-            <a href="contact.html?plan=annual" class="btn-secondary">Pro Annual चुनें (₹559)</a>
+            <a href="contact.html?plan=annual" class="btn-secondary">Choose Pro Annual (₹559)</a>
           </div>
         </div>
 
         <p class="pricing-guarantee-note">
-          सुरक्षित भुगतान Razorpay द्वारा संचालित &bull; डिजिटल सेवा होने के कारण सफल भुगतान के बाद Pro तुरंत एक्टिव हो जाता है।
+          Secure payment processing powered by Razorpay &bull; As a digital service, Pro features activate immediately upon payment verification.
         </p>
       </div>
     </section>
 
-    <!-- 5. FAQ (5 सवाल, छोटे जवाब) -->
+    <!-- 5. FAQ (5 Crisp Questions & Answers) -->
     <section id="faq" class="section">
       <div class="container">
         <div class="section-head">
           <span class="section-tag">FAQ</span>
-          <h2 class="section-title">अक्सर पूछे जाने वाले सवाल</h2>
-          <p class="section-desc">PwnStay के उपयोग और नीतियों से जुड़ी स्पष्ट जानकारी।</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Clear answers regarding PwnStay features, privacy, and billing.</p>
         </div>
 
         <div class="faq-wrap">
           <div class="faq-item">
-            <h3 class="faq-question">1. क्या ऐप फ़्री है?</h3>
+            <h3 class="faq-question">1. Is PwnStay free to use?</h3>
             <p class="faq-answer">
-              हाँ, PwnStay का बुनियादी वर्ज़न पूरी तरह मुफ़्त है, जिसमें 60 मिनट तक का Focus Lock, टाइमटेबल और लेक्चर प्लेयर शामिल हैं। केवल अतिरिक्त उन्नत टूल्स (जैसे 24 घंटे तक का लॉक, असीमित फ़ाइलें, कोड कार्ड्स और ड्राइव बैकअप) के लिए Pro प्लान लिया जाता है।
+              Yes, PwnStay offers a generous Free tier that includes up to 60 minutes of Focus Lock, exam timetable planning, and the distraction-free lecture player. You only pay if you need advanced Pro capabilities like 1–24 hour lock sessions, unlimited subject folders, code cards, and cloud backups.
             </p>
           </div>
 
           <div class="faq-item">
-            <h3 class="faq-question">2. कौन से प्लेटफ़ॉर्म पर चलता है?</h3>
+            <h3 class="faq-question">2. Which devices and platforms are supported?</h3>
             <p class="faq-answer">
-              PwnStay मुख्य रूप से Windows डेस्कटॉप/लैपटॉप और Android स्मार्टफ़ोन/टैबलेट पर काम करता है ताकि छात्र अपनी सुविधानुसार पढ़ाई कर सकें।
+              PwnStay runs natively on Windows desktops/laptops and Android smartphones/tablets, giving students a seamless study environment across their primary study devices.
             </p>
           </div>
 
           <div class="faq-item">
-            <h3 class="faq-question">3. Focus Lock क्या है?</h3>
+            <h3 class="faq-question">3. What is Focus Lock?</h3>
             <p class="faq-answer">
-              Focus Lock एक वैकल्पिक अध्ययन टूल है। जब आप इसे चालू करते हैं, तो यह चुने गए समय के लिए ध्यान भटकाने वाले ऐप्स और सूचनाओं को शांत कर देता है ताकि आप पूरी एकाग्रता से सिर्फ़ अपनी किताबों और नोट्स पर ध्यान दे सकें।
+              Focus Lock is an optional self-regulation study tool. When activated by the student, it gently silences distracting apps and notifications for your chosen duration so you can study with calm, uninterrupted concentration.
             </p>
           </div>
 
           <div class="faq-item">
-            <h3 class="faq-question">4. मेरी फ़ाइलें और डेटा सुरक्षित हैं?</h3>
+            <h3 class="faq-question">4. Are my study files and personal data secure?</h3>
             <p class="faq-answer">
-              हाँ, बिल्कुल। आपकी अध्ययन फ़ाइलें, किताबें और निजी नोट्स आपके कंप्यूटर या फ़ोन पर ही रहते हैं और किसी सर्वर पर अपलोड नहीं होते। केवल आपकी ईमेल और एक्टिव प्लान की जानकारी सुरक्षित रूप से Supabase पर रखी जाती है।
+              100% private. Your textbooks, PDFs, and personal notes stay strictly on your local device storage and are never uploaded to our servers. Only your account email and active plan tier are securely stored on Supabase.
             </p>
           </div>
 
           <div class="faq-item">
-            <h3 class="faq-question">5. सब्सक्रिप्शन कैसे रद्द करें और रिफंड कैसे मिलेगा?</h3>
+            <h3 class="faq-question">5. How can I cancel my subscription and receive a refund?</h3>
             <p class="faq-answer">
-              आप कभी भी pwnstudioteam@gmail.com पर ईमेल भेजकर अपना सब्सक्रिप्शन रद्द कर सकते हैं। यदि किसी तकनीकी समस्या या डबल चार्जिंग की वजह से आपका Pro एक्टिव नहीं हुआ, तो आपकी शिकायत पर 5 से 7 कार्य-दिवसों में पूरा रिफंड उसी पेमेंट माध्यम में वापस भेज दिया जाता है।
+              You can cancel anytime by emailing us at pwnstudioteam@gmail.com. If an activation error or double charge occurs, we issue a full refund back to your original payment method within 5 to 7 business days.
             </p>
           </div>
         </div>
@@ -327,7 +337,7 @@
     </section>
   </main>
 
-  <!-- 6. फ़ुटर -->
+  <!-- 6. Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
@@ -339,12 +349,12 @@
             <span>PwnStay</span>
           </div>
           <p>
-            PwnStay एक प्रोडक्ट है <strong>Pawan Dhiwar (PwnStudio)</strong> का। यह विद्यार्थियों को शांतिपूर्ण, एकाग्र और समयबद्ध अध्ययन वातावरण प्रदान करने के लिए बनाया गया डिजिटल एप्लिकेशन है।
+            PwnStay is a product of <strong>Pawan Dhiwar (PwnStudio)</strong>. Dedicated to providing students with a calm, focused, and distraction-free academic study ecosystem.
           </p>
         </div>
 
         <div>
-          <h4 class="footer-col-title">नेविगेशन</h4>
+          <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-links-list">
             <li><a href="#features">Features</a></li>
             <li><a href="#pricing">Pricing</a></li>
@@ -355,7 +365,7 @@
         </div>
 
         <div>
-          <h4 class="footer-col-title">क़ानूनी नीतियाँ</h4>
+          <h4 class="footer-col-title">Legal &amp; Policies</h4>
           <ul class="footer-links-list">
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms &amp; Conditions</a></li>
@@ -367,11 +377,11 @@
 
       <div class="footer-bottom">
         <div class="footer-contact-info">
-          <span>📧 <strong>ईमेल:</strong> <a href="mailto:pwnstudioteam@gmail.com">pwnstudioteam@gmail.com</a></span> &bull; 
-          <span>📍 <strong>पता:</strong> भिलाई, छत्तीसगढ़ - 490020, भारत</span>
+          <span>📧 <strong>Support:</strong> <a href="mailto:pwnstudioteam@gmail.com">pwnstudioteam@gmail.com</a></span> &bull; 
+          <span>📍 <strong>Location:</strong> Bhilai, Chhattisgarh - 490020, India</span>
         </div>
         <div>
-          &copy; 2026 PwnStay. All rights reserved.
+          &copy; 2026 PwnStay &bull; Pawan Dhiwar (PwnStudio). All rights reserved.
         </div>
       </div>
     </div>
