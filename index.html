@@ -1,1149 +1,381 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PwnStay — The Academic Study Station &amp; Focus Lock Desk</title>
-  <meta name="description" content="PwnStay is the dedicated student study ecosystem. Read textbooks, write code notes, practice question banks, and engage distraction-free Exam Lock Kiosks to achieve 100% study stamina." />
+  <title>PwnStay — विद्यार्थियों के लिए फ़ोकस और स्टडी ऐप</title>
+  <meta name="description" content="PwnStay पढ़ाई के समय ध्यान भटकाने वाली चीज़ें बंद करता है और नोट्स, स्टडी फ़ाइलें, टाइमटेबल व रिपोर्ट एक जगह रखता है।" />
   <link rel="icon" type="image/png" href="./assets/pwnstay_logo.png" />
   <link rel="shortcut icon" href="./assets/pwnstay.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=3.3" />
+  <link rel="stylesheet" href="./styles.css?v=4.0" />
 </head>
 <body>
-  <div class="bg-ambient"></div>
-  <div class="grid-overlay"></div>
 
-  <!-- Navigation Bar -->
+  <!-- 1. हेडर -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
         <div class="brand-icon-wrap">
-          <img src="./assets/pwnstay_logo.png" alt="PwnStay" />
+          <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
         </div>
-        <span>Pwn<span class="accent">Stay</span></span>
+        <span>PwnStay</span>
       </a>
 
       <nav class="nav-links">
-        <a href="#pillars">Features</a>
-        <a href="#lock-experience">Exam Lock</a>
+        <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
       </nav>
 
-      <div class="nav-cta-group">
-        <button class="btn-nav-store trigger-coming-soon" data-platform="Store Download" type="button">
-          <span>Get App</span>
-        </button>
-      </div>
+      <a href="#pricing" class="btn-primary">Get the app</a>
     </div>
   </header>
 
+  <!-- 2. हीरो सेक्शन -->
   <main id="top">
-    <!-- Hero Section: Academic Focus & Deep Stamina -->
-    <section class="hero">
+    <section class="hero-section">
       <div class="container">
-        <!-- Glowing Orbiting Hero Animation -->
-        <div class="hero-orbit-stage">
-          <div class="hero-orbit-ring"></div>
-          <div class="hero-orbit-card">
-            <img src="./assets/pwnstay_logo.png" alt="PwnStay Logo" />
-          </div>
+        <div class="hero-pill">
+          <span>शांत व एकाग्र अध्ययन वातावरण</span>
         </div>
-
-        <div class="hero-pill-badge">
-          <span class="pulse-dot"></span>
-          <span>Official Release v1.0.0 &bull; Windows &amp; Android Ready</span>
-        </div>
-
-        <h1>
-          Your Distraction-Free <br />
-          <span class="gradient-text">Focus &amp; Study Hub</span>
-        </h1>
-
-        <p class="subtitle">
-          PwnStay combines an dedicated Focus Lock Kiosk, native physical Windows drive explorer (C:, D:, E:), 
-          3D study hydration tracking, ad-free YouTube lecture playlists, and deep PDF report generation in one local-first workstation.
+        <h1 class="hero-headline">विद्यार्थियों के लिए फ़ोकस और स्टडी ऐप</h1>
+        <p class="hero-subheadline">
+          PwnStay पढ़ाई के समय ध्यान भटकाने वाली चीज़ें बंद करता है और नोट्स, स्टडी फ़ाइलें, टाइमटेबल व रिपोर्ट एक जगह रखता है।
         </p>
 
-        <!-- Exam / Academic Badges Row -->
-        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:28px;">
-          <span style="background:rgba(255,255,255,0.04); border:1px solid var(--border-subtle); padding:5px 14px; border-radius:99px; font-size:0.8rem; color:#E2E8F0;">🎓 College &amp; University Prep</span>
-          <span style="background:rgba(255,255,255,0.04); border:1px solid var(--border-subtle); padding:5px 14px; border-radius:99px; font-size:0.8rem; color:#E2E8F0;">🎯 UPSC &bull; JEE &bull; NEET &bull; GATE &bull; SSC</span>
-          <span style="background:rgba(255,255,255,0.04); border:1px solid var(--border-subtle); padding:5px 14px; border-radius:99px; font-size:0.8rem; color:#E2E8F0;">💻 Computer Science &bull; Code Cards</span>
-          <span style="background:rgba(255,255,255,0.04); border:1px solid var(--border-subtle); padding:5px 14px; border-radius:99px; font-size:0.8rem; color:#E2E8F0;">📖 1–24h Marathon Study Locks</span>
+        <div class="hero-cta-wrap">
+          <a href="#pricing" class="btn-primary">प्लान देखें और शुरू करें</a>
+          <a href="#features" class="btn-secondary">फ़ीचर्स जानें</a>
         </div>
 
-        <!-- Official Store Badges (Google Play & Microsoft Store) -->
-        <div class="store-badges-wrap">
-          <!-- Google Play Store Official Badge -->
-          <button class="store-badge-btn trigger-coming-soon" data-platform="Google Play Store" type="button">
-            <svg class="store-icon-svg" viewBox="0 0 24 24" fill="none">
-              <path d="M3.609 1.814L13.793 12 3.61 22.186A2.37 2.37 0 0 1 3 20.5V3.5c0-.65.234-1.25.609-1.686z" fill="#00C3FF"/>
-              <path d="M17.186 8.607L5.05 1.71a2.38 2.38 0 0 0-1.44-.446L13.793 12l3.393-3.393z" fill="#00E676"/>
-              <path d="M13.793 12l3.393 3.393L5.05 22.29a2.38 2.38 0 0 1-1.44-.446L13.793 12z" fill="#FF3D00"/>
-              <path d="M21.22 10.887l-4.034-2.28L13.793 12l3.393 3.393 4.034-2.28a1.28 1.28 0 0 0 0-2.226z" fill="#FFC400"/>
-            </svg>
-            <div class="badge-texts">
-              <span class="badge-small">GET IT ON</span>
-              <span class="badge-title">Google Play</span>
-            </div>
-          </button>
-
-          <!-- Microsoft Store Official Badge -->
-          <button class="store-badge-btn trigger-coming-soon" data-platform="Microsoft Store" type="button">
-            <svg class="store-icon-svg" viewBox="0 0 88 88" fill="none">
-              <path fill="#F25022" d="M0 0h41.5v41.5H0z"/>
-              <path fill="#7FBA00" d="M46.5 0H88v41.5H46.5z"/>
-              <path fill="#00A4EF" d="M0 46.5h41.5V88H0z"/>
-              <path fill="#FFB900" d="M46.5 46.5H88V88H46.5z"/>
-            </svg>
-            <div class="badge-texts">
-              <span class="badge-small">Download from</span>
-              <span class="badge-title">Microsoft Store</span>
-            </div>
-          </button>
-        </div>
-
-        <!-- 3D Interactive Student Study Desk Mockup -->
-        <div class="hero-stage-3d">
-          <div class="mockup-window">
-            <div class="window-header">
-              <div class="window-dots">
-                <span class="dot-red"></span>
-                <span class="dot-yellow"></span>
-                <span class="dot-green"></span>
-              </div>
-              <div class="window-title">
-                <span>📖 PwnStay Academic Workstation &bull; Target: Final Exams 2026</span>
-              </div>
-              <div class="window-header-streak">🔥 14-DAY STUDY STREAK</div>
-            </div>
-
-            <div class="window-body">
-              <!-- Left Sidebar: Study Subject Vaults -->
-              <div class="window-sidebar">
-                <div class="sidebar-label">Study Subject Vaults</div>
-                <div class="sidebar-item active">&#128218; Computer Networks (C:)</div>
-                <div class="sidebar-item">&#128217; Operating Systems (D:)</div>
-                <div class="sidebar-item">&#128215; Data Structures &amp; Algo</div>
-                <div class="sidebar-item">&#9654;&#65039; MIT / NPTEL Lectures</div>
-                <div class="sidebar-item">&#128197; Exam Revision Schedule</div>
-                <div class="sidebar-item">&#128202; Weekly Study Report</div>
-              </div>
-
-              <!-- Main Content: Active Study Session & Storage Drives -->
-              <div class="window-main">
-                <div class="stage-banner">
-                  <div>
-                    <h4>Exam Mode Active &bull; Subject: Computer Networks</h4>
-                    <p>Desktop games suppressed &bull; Browser distractions blocked &bull; In Kiosk Mode</p>
-                  </div>
-                  <div class="timer-pill">
-                    <span>&#9201;</span>
-                    <span id="headerClockCountdown">04:15:30</span>
-                  </div>
-                </div>
-
-                <!-- Local Course Material Storage (Offline • Zero Server Leak) -->
-                <div>
-                  <div class="sidebar-label">Local Course Material Storage (Offline &bull; Zero Server Leak)</div>
-                  <div class="drives-grid">
-                    <div class="drive-card">
-                      <div class="drive-name">💾 Semester Notes (C:)</div>
-                      <div class="drive-bar"><div class="drive-bar-fill" style="width: 72%;"></div></div>
-                      <div class="drive-meta">42 Subject Folders &bull; 310 PDFs</div>
-                    </div>
-                    <div class="drive-card">
-                      <div class="drive-name">💾 Video Lectures (D:)</div>
-                      <div class="drive-bar"><div class="drive-bar-fill" style="width: 55%;"></div></div>
-                      <div class="drive-meta">18 Video Playlists &bull; Offline</div>
-                    </div>
-                    <div class="drive-card">
-                      <div class="drive-name">💾 Question Banks (E:)</div>
-                      <div class="drive-bar"><div class="drive-bar-fill" style="width: 30%;"></div></div>
-                      <div class="drive-meta">10 Years Solved Papers</div>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Active Reader -->
-                <div class="active-reader-strip">
-                  <div class="reader-file-info">
-                    <strong>Current Active Reader:</strong> UGC_NET_Computer_Networks_Complete_Master_Guide.pdf (Page 84/320)
-                  </div>
-                  <span class="reader-badge">Split-Screen Note-Taking</span>
-                </div>
-              </div>
-
-              <!-- Right Panel: Authentic App Water Bottle & Hydration -->
-              <div class="window-right-panel">
-                <div class="sidebar-label">Hydration &amp; Stamina</div>
-                <div class="bottle-widget">
-                  <div style="font-size:0.72rem; color:var(--text-muted); margin-bottom:8px;">Live 3D Fluid Physics</div>
-                  
-                  <!-- AUTHENTIC WATER BOTTLE FROM REALISTIC3DWATERBOTTLE.TSX -->
-                  <div class="real-bottle-wrap">
-                    <!-- 1. Metallic Beveled Cap -->
-                    <div class="real-bottle-cap"></div>
-                    <!-- 2. Translucent Glass Neck -->
-                    <div class="real-bottle-neck"></div>
-                    <!-- 3. Glass Vessel with Dual Waves & Bubbles -->
-                    <div class="real-bottle-vessel">
-                      <div class="falling-droplet"></div>
-                      <div class="bottle-water-reservoir" style="height: 72%;">
-                        <svg class="wave-svg-1" viewBox="0 0 360 24">
-                          <path d="M 0 12 C 8.2 12, 14.3 5, 22.5 5 C 30.7 5, 36.8 12, 45 12 C 53.2 12, 59.3 19, 67.5 19 C 75.7 19, 81.8 12, 90 12 C 98.2 12, 104.3 5, 112.5 5 C 120.7 5, 126.8 12, 135 12 C 143.2 12, 149.3 19, 157.5 19 C 165.7 19, 171.8 12, 180 12 C 188.2 12, 194.3 5, 202.5 5 C 210.7 5, 216.8 12, 225 12 C 233.2 12, 239.3 19, 247.5 19 C 255.7 19, 261.8 12, 270 12 C 278.2 12, 284.3 5, 292.5 5 C 300.7 5, 306.8 12, 315 12 C 323.2 12, 329.3 19, 337.5 19 C 345.7 19, 351.8 12, 360 12 V 24 H 0 Z"></path>
-                        </svg>
-                        <svg class="wave-svg-2" viewBox="0 0 360 24">
-                          <path d="M 0 12 C 8.2 12, 14.3 19, 22.5 19 C 30.7 19, 36.8 12, 45 12 C 53.2 12, 59.3 5, 67.5 5 C 75.7 5, 81.8 12, 90 12 C 98.2 12, 104.3 19, 112.5 19 C 120.7 19, 126.8 12, 135 12 C 143.2 12, 149.3 5, 157.5 5 C 165.7 5, 171.8 12, 180 12 C 188.2 12, 194.3 19, 202.5 19 C 210.7 19, 216.8 12, 225 12 C 233.2 12, 239.3 5, 247.5 5 C 255.7 5, 261.8 12, 270 12 C 278.2 12, 284.3 19, 292.5 19 C 300.7 19, 306.8 12, 315 12 C 323.2 12, 329.3 5, 337.5 5 C 345.7 5, 351.8 12, 360 12 V 24 H 0 Z"></path>
-                        </svg>
-                        <div class="real-bubble-1"></div>
-                        <div class="real-bubble-2"></div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div style="font-size:0.95rem; font-weight:800; color:#34D399; margin-top:8px;">1,900 ml / 2,500 ml</div>
-                  <div style="font-size:0.7rem; color:var(--text-muted); margin-top:2px;">Target: 76% Achieved</div>
-                </div>
-
-                <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border-subtle); border-radius:12px; padding:12px;">
-                  <div class="sidebar-label">Today's Study Log</div>
-                  <div style="font-size:1.4rem; font-weight:800; color:#34D399;">6.2 Hours</div>
-                  <div style="font-size:0.72rem; color:var(--text-muted);">Goal: 8.0 hrs &bull; 77% Done</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p class="hero-notice-line">
+          Windows और Android के लिए उपलब्ध &bull; सरल, तेज़ और सुरक्षित
+        </p>
       </div>
     </section>
 
-    <!-- Pro Features Showcase: Lock, Timetable, Notes, and Local Drives -->
-    <section id="pillars" class="pillars-section">
+    <!-- 3. फ़ीचर ब्लॉक (6 मुख्य फ़ीचर्स) -->
+    <section id="features" class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag">PwnStay Pro Features</span>
-          <h2>Professional Study Tools Built for Academic Excellence</h2>
-          <p>
-            Supercharge your study routine with distraction-free exam kiosks, smart routine planners, and code cards.
+        <div class="section-head">
+          <span class="section-tag">फ़ीचर्स</span>
+          <h2 class="section-title">पढ़ाई के लिए ज़रूरी हर टूल एक जगह</h2>
+          <p class="section-desc">
+            विद्यार्थियों की दैनिक अध्ययन दिनचर्या को व्यवस्थित और शांत बनाने के लिए तैयार किए गए 6 मुख्य फ़ीचर्स।
           </p>
         </div>
 
-        <div class="pillars-grid">
-          <!-- Pro Feature 1: 1–24h Focus Lock -->
-          <div class="pillar-card">
-            <span class="pillar-number">01</span>
-            <div class="pillar-icon-box">🔒</div>
-            <h3>Extended Focus Lock (1–24h)</h3>
-            <p>
-              Engage distraction-free fullscreen Exam Kiosk mode for 1 to 24 continuous hours. Automatically hides desktop icons and blocks gaming or social distractions.
-            </p>
-            <div class="pillar-mini-ui">
-              <div class="mini-ui-header">
-                <span class="mini-ui-tag" style="background:rgba(239,68,68,0.15); color:#FCA5A5;">Exam Kiosk Active</span>
-                <span class="mini-ui-status" style="color:#34D399;">04:15:30 Remaining</span>
+        <div class="features-grid">
+          <!-- फ़ीचर 1: Focus Lock -->
+          <div class="feature-card">
+            <div>
+              <div class="feature-top">
+                <div class="feature-title-wrap">
+                  <span class="feature-icon">🔒</span>
+                  <h3 class="feature-title">Focus Lock</h3>
+                </div>
+                <span class="feature-badge free">Free / Pro</span>
               </div>
-              <div class="mini-lock-row">
-                <span class="mini-shield-badge">🛡️ LockHook ON</span>
-                <span class="mini-shield-badge">🚫 Zero App Switching</span>
-              </div>
+              <p class="feature-sentence">
+                पढ़ाई के समय ध्यान भटकाने वाली चीज़ें बंद। Free में 60 मिनट तक, Pro में 1 से 24 घंटे।
+              </p>
+            </div>
+            <div class="feature-media-preview">
+              <img src="./assets/focus_lock_3d.jpg" alt="PwnStay Focus Lock" loading="lazy" />
             </div>
           </div>
 
-          <!-- Pro Feature 2: Smart Timetable & Conflict Alerts -->
-          <div class="pillar-card">
-            <span class="pillar-number">02</span>
-            <div class="pillar-icon-box">📅</div>
-            <h3>Timetable &amp; Conflict Alerts</h3>
-            <p>
-              Build structured weekly routines, track exam countdowns, and get instant automated alerts when study blocks conflict with class schedules or revision targets.
-            </p>
-            <div class="pillar-mini-ui">
-              <div class="mini-ui-header">
-                <span class="mini-ui-tag" style="background:rgba(245,158,11,0.15); color:#FCD34D;">Conflict Detection</span>
-                <span class="mini-ui-status">Weekly Grid</span>
+          <!-- फ़ीचर 2: Study Files -->
+          <div class="feature-card">
+            <div>
+              <div class="feature-top">
+                <div class="feature-title-wrap">
+                  <span class="feature-icon">📁</span>
+                  <h3 class="feature-title">Study Files</h3>
+                </div>
+                <span class="feature-badge free">Free / Pro</span>
               </div>
-              <div class="mini-checklist-item" style="color:#FCD34D;">⚠️ 04:00 PM: Physics Lab overlaps Study Block</div>
-              <div class="mini-checklist-item">&#10003; 06:00 PM: Deep Calculus Revision</div>
+              <p class="feature-sentence">
+                सब्जेक्ट फ़ोल्डर, PDF और मीडिया व्यूअर। Free में सीमित, Pro में अनलिमिटेड।
+              </p>
+            </div>
+            <div class="feature-media-preview">
+              <img src="./assets/drive_explorer_3d.jpg" alt="PwnStay Study Files" loading="lazy" />
             </div>
           </div>
 
-          <!-- Pro Feature 3: Digital Notes & Code Cards -->
-          <div class="pillar-card">
-            <span class="pillar-number">03</span>
-            <div class="pillar-icon-box">✍️</div>
-            <h3>Notes Studio &amp; Code Cards</h3>
-            <p>
-              Create Markdown lecture notes, formula cheat sheets, and syntax-highlighted code cards for Python, C++, and Java. Export clean study PDFs with 1 click.
-            </p>
-            <div class="pillar-mini-ui">
-              <div class="mini-ui-header">
-                <span class="mini-ui-tag">Code Cards Studio</span>
-                <span class="mini-ui-status">Python 3.12</span>
+          <!-- फ़ीचर 3: Notes & Code Cards -->
+          <div class="feature-card">
+            <div>
+              <div class="feature-top">
+                <div class="feature-title-wrap">
+                  <span class="feature-icon">📝</span>
+                  <h3 class="feature-title">Notes &amp; Code Cards</h3>
+                </div>
+                <span class="feature-badge pro">Pro</span>
               </div>
-              <div class="mini-code-snippet">
-                <code><span style="color:#60A5FA;">def</span> <span style="color:#FCD34D;">binary_search</span>(arr, x):<br />
-                &nbsp;&nbsp;l, r = 0, len(arr) - 1<br />
-                &nbsp;&nbsp;<span style="color:#94A3B8;"># Study Flashcard Snippet</span></code>
-              </div>
+              <p class="feature-sentence">
+                लेक्चर नोट्स, फ़ॉर्मूला शीट और PDF एक्सपोर्ट।
+              </p>
+            </div>
+            <div class="feature-media-preview">
+              <img src="./assets/img1.jpg" alt="PwnStay Notes and Code Cards" loading="lazy" />
             </div>
           </div>
 
-          <!-- Pro Feature 4: Physical Drive Explorer -->
-          <div class="pillar-card">
-            <span class="pillar-number">04</span>
-            <div class="pillar-icon-box">💾</div>
-            <h3>Local Drive Explorer (C:, D:, E:)</h3>
-            <p>
-              Directly access physical laptop disk volumes offline. Organize 300+ PDFs and course folders with zero cloud lag and 100% private in-memory browsing.
-            </p>
-            <div class="pillar-mini-ui">
-              <div class="mini-ui-header">
-                <span class="mini-ui-tag">Offline Storage</span>
-                <span class="mini-ui-status">Zero Cloud Leak</span>
+          <!-- फ़ीचर 4: Planner -->
+          <div class="feature-card">
+            <div>
+              <div class="feature-top">
+                <div class="feature-title-wrap">
+                  <span class="feature-icon">📅</span>
+                  <h3 class="feature-title">Planner</h3>
+                </div>
+                <span class="feature-badge free">Free</span>
               </div>
-              <div class="mini-checklist-item">&#10003; C:/ Semester 4 Notes (42 Folders)</div>
-              <div class="mini-checklist-item">&#10003; D:/ Video Lectures &amp; Playlists</div>
+              <p class="feature-sentence">
+                टाइमटेबल, एग्ज़ाम काउंटडाउन और रिवीज़न रिमाइंडर।
+              </p>
+            </div>
+            <div class="feature-media-preview">
+              <img src="./assets/img2.jpg" alt="PwnStay Exam Routine Planner" loading="lazy" />
             </div>
           </div>
+
+          <!-- फ़ीचर 5: Lecture Player -->
+          <div class="feature-card">
+            <div>
+              <div class="feature-top">
+                <div class="feature-title-wrap">
+                  <span class="feature-icon">▶️</span>
+                  <h3 class="feature-title">Lecture Player</h3>
+                </div>
+                <span class="feature-badge free">Free</span>
+              </div>
+              <p class="feature-sentence">
+                बिना ध्यान भटकाए यूट्यूब लेक्चर प्लेलिस्ट।
+              </p>
+            </div>
+            <div class="feature-media-preview">
+              <img src="./assets/youtube_study_3d.jpg" alt="PwnStay Lecture Player" loading="lazy" />
+            </div>
+          </div>
+
+          <!-- फ़ीचर 6: Reports & Backup -->
+          <div class="feature-card">
+            <div>
+              <div class="feature-top">
+                <div class="feature-title-wrap">
+                  <span class="feature-icon">📊</span>
+                  <h3 class="feature-title">Reports &amp; Backup</h3>
+                </div>
+                <span class="feature-badge pro">Pro</span>
+              </div>
+              <p class="feature-sentence">
+                पढ़ाई के घंटों की PDF रिपोर्ट और Google Drive बैकअप।
+              </p>
+            </div>
+            <div class="feature-media-preview">
+              <img src="./assets/img3.jpg" alt="PwnStay Study Hours Reports and Backup" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hydration-note">
+          💧 <strong>दैनिक स्वास्थ्य:</strong> लंबे अध्ययन सत्रों के दौरान हाइड्रेटेड रहने के लिए पानी पीने व ब्रेक लेने के सौम्य रिमाइंडर्स।
         </div>
       </div>
     </section>
 
-    <!-- MASTERCLASS INTERACTIVE 3D STUDY LOCK EXPERIENCE -->
-    <section id="lock-experience" class="lock-master-section">
+    <!-- 4. Pricing (तीन कार्ड्स) -->
+    <section id="pricing" class="section">
       <div class="container">
-        <div class="lock-kiosk-box">
-          <div class="kiosk-kicker-bar">
-            <div class="kiosk-status-tag">
-              <span class="pulse-dot"></span>
-              <span id="kioskStatusText">HARDWARE-LEVEL EXAM KIOSK &bull; LIVE FOCUS ACTIVE</span>
-            </div>
-            <div style="font-size:0.8rem; color:var(--text-muted);">
-              Session Target: 4.0 Hours &bull; Zero Alt-Tab Escapes
-            </div>
-          </div>
-
-          <div class="lock-dual-layout">
-            <!-- Left: Giant Mechanical Padlock & Live Cyber Timer -->
-            <div class="lock-control-col">
-              <div id="interactivePadlock" class="lock-stage-3d is-locked">
-                <div class="shackle-3d"></div>
-                <div class="lock-body-3d">
-                  <div class="lock-keyhole-glow"></div>
-                  <div class="lock-text-banner" id="lockStateText">KIOSK LOCKED</div>
-                  <div style="font-size:0.68rem; color:var(--text-muted); letter-spacing:0.05em;">PWNSTAY LOCKHOOK</div>
-                </div>
-              </div>
-
-              <!-- High-Precision Cyber Focus Timer -->
-              <div class="live-clock-card" style="margin-top:20px;">
-                <div style="font-size:0.75rem; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.1em; font-weight:700;">
-                  Focus Session Countdown
-                </div>
-                <div class="live-timer-digits">
-                  <div class="time-digit-box" id="clockHours">03</div>
-                  <span>:</span>
-                  <div class="time-digit-box" id="clockMinutes">45</div>
-                  <span>:</span>
-                  <div class="time-digit-box" id="clockSeconds">12</div>
-                  <span>.</span>
-                  <div class="time-digit-box time-ms-box" id="clockMillis">84</div>
-                </div>
-                <div style="font-size:0.82rem; color:var(--accent-light); font-weight:600;">
-                  &#10003; Desktop Icons Hidden &bull; Taskbar Guard ON
-                </div>
-              </div>
-
-              <button id="toggleLockBtn" class="btn-lock-interact" type="button">
-                <span>🔒 Lock Engaged &bull; Click to Toggle Break Simulation</span>
-              </button>
-            </div>
-
-            <!-- Right: Dynamic Transformation Stage (Apps Lock Down vs Study Opens) -->
-            <div class="lock-transform-stage">
-              <!-- Sub-panel 1: Distraction Apps Auto-Locked -->
-              <div class="distraction-lock-box" id="distractionBox">
-                <div class="stage-section-title">
-                  <span class="status-indicator red-dot"></span>
-                  <strong>Distraction Purge (Auto-Locked &amp; Suppressed)</strong>
-                </div>
-                <div class="distraction-apps-grid">
-                  <div class="app-lock-tile locked">
-                    <span class="app-icon">📱</span>
-                    <div class="app-info">
-                      <div class="app-title">Instagram Reels</div>
-                      <div class="app-state">Suppressed &bull; Access Denied</div>
-                    </div>
-                    <span class="lock-stamp">🔒 BLOCKED</span>
-                  </div>
-                  <div class="app-lock-tile locked">
-                    <span class="app-icon">📺</span>
-                    <div class="app-info">
-                      <div class="app-title">YouTube Shorts &amp; Feed</div>
-                      <div class="app-state">Suppressed &bull; Zero Feeds</div>
-                    </div>
-                    <span class="lock-stamp">🔒 BLOCKED</span>
-                  </div>
-                  <div class="app-lock-tile locked">
-                    <span class="app-icon">🎮</span>
-                    <div class="app-info">
-                      <div class="app-title">Steam &amp; PC Games</div>
-                      <div class="app-state">Process Intercepted</div>
-                    </div>
-                    <span class="lock-stamp">🔒 BLOCKED</span>
-                  </div>
-                  <div class="app-lock-tile locked">
-                    <span class="app-icon">💬</span>
-                    <div class="app-info">
-                      <div class="app-title">Discord &amp; Social Chats</div>
-                      <div class="app-state">Notifications Muted</div>
-                    </div>
-                    <span class="lock-stamp">🔒 BLOCKED</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Sub-panel 2: Study Materials Blossom & Open -->
-              <div class="study-bloom-box" id="studyBloomBox">
-                <div class="stage-section-title">
-                  <span class="status-indicator green-dot"></span>
-                  <strong>Academic Materials (Auto-Opened &amp; Active)</strong>
-                </div>
-                <div class="study-materials-grid">
-                  <!-- Open Textbook Animation -->
-                  <div class="material-open-card book-card active">
-                    <div class="book-3d-visual">
-                      <div class="book-cover-left">
-                        <div class="book-spine"></div>
-                        <div class="book-page-text">
-                          <span class="page-title">📖 Computer Networks</span>
-                          <span class="page-snippet">Ch 4: TCP Congestion Control &bull; Page 142/320</span>
-                          <div class="page-glow-formula">Formula: CongestionWindow = cwnd + MSS</div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="material-status-badge">&#10003; Textbook Opened in Split-View</div>
-                  </div>
-
-                  <!-- Open Notebook & Live Fountain Pen -->
-                  <div class="material-open-card notebook-card active">
-                    <div class="notebook-3d-visual">
-                      <div class="spiral-binding"></div>
-                      <div class="notebook-ruled-page">
-                        <div class="smart-pen-icon">✍️</div>
-                        <div class="handwritten-code">
-                          <span style="color:#60A5FA;">def</span> <span style="color:#FCD34D;">dijkstra</span>(graph):<br />
-                          &nbsp;&nbsp;return shortest_path
-                        </div>
-                      </div>
-                    </div>
-                    <div class="material-status-badge">&#10003; Lecture Notes &amp; Smart Pen Active</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Regain-Inspired Impact & Transformation Section -->
-    <section class="impact-section">
-      <div class="container">
-        <!-- Quantified Metrics Strip -->
-        <div class="metrics-strip">
-          <div class="metric-box">
-            <div class="metric-number">+4.2<span class="metric-unit">hrs</span></div>
-            <div class="metric-label">Daily Deep Study Stamina Reclaimed</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-number">0<span class="metric-unit">telemetry</span></div>
-            <div class="metric-label">100% Local Hard Drive Privacy</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-number">100<span class="metric-unit">%</span></div>
-            <div class="metric-label">Strict Kiosk Focus Lock</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-number">2,500<span class="metric-unit">ml</span></div>
-            <div class="metric-label">Physical Hydration Goal Tracking</div>
-          </div>
-        </div>
-
-        <div class="section-header" style="margin-top: 60px;">
-          <span class="section-tag">The Focus Transformation</span>
-          <h2>Break the Doomscroll Cycle. Master Your Exams.</h2>
-          <p>
-            The average student loses over 4 hours every day switching between study tabs, Instagram Reels, and gaming alerts. 
-            Here is what changes when you lock your desk with PwnStay.
+        <div class="section-head">
+          <span class="section-tag">पारदर्शी मूल्य</span>
+          <h2 class="section-title">सरल और किफ़ायती प्लान</h2>
+          <p class="section-desc">
+            पैसा सिर्फ़ Pro फ़ीचर्स के लिए लिया जाता है। यह एक 100% डिजिटल सेवा है—कोई छुपा हुआ शुल्क नहीं।
           </p>
-        </div>
-
-        <!-- Before vs After Comparison Grid -->
-        <div class="comparison-grid">
-          <!-- Without PwnStay -->
-          <div class="comparison-card without">
-            <div class="comparison-badge without-badge">❌ Without PwnStay</div>
-            <h3>The Distracted Student</h3>
-            <ul class="comparison-list">
-              <li>
-                <span class="icon-cross">&#10007;</span>
-                <div><strong>Doomscroll Traps:</strong> Open browser for research, end up watching 90 minutes of algorithmic shorts.</div>
-              </li>
-              <li>
-                <span class="icon-cross">&#10007;</span>
-                <div><strong>Easy Exit Fatigue:</strong> Normal study timers allow 1-click cancel whenever willpower dips.</div>
-              </li>
-              <li>
-                <span class="icon-cross">&#10007;</span>
-                <div><strong>Cluttered Drive Downloads:</strong> Textbooks and lecture notes scattered haphazardly across the machine.</div>
-              </li>
-              <li>
-                <span class="icon-cross">&#10007;</span>
-                <div><strong>Physical Dehydration:</strong> Hours of screen glare without water breaks causing afternoon brain fog.</div>
-              </li>
-            </ul>
-          </div>
-
-          <!-- With PwnStay Pro -->
-          <div class="comparison-card with">
-            <div class="comparison-badge with-badge">&#10003; With PwnStay Pro</div>
-            <h3>The High-Stamina Scholar</h3>
-            <ul class="comparison-list">
-              <li>
-                <span class="icon-check">&#10003;</span>
-                <div><strong>Hardware LockHook:</strong> Desktop icons hidden and social apps suppressed with strict 1–24h Exam Kiosk.</div>
-              </li>
-              <li>
-                <span class="icon-check">&#10003;</span>
-                <div><strong>Pure Educational Media:</strong> Ad-free lecture streaming without comment sections or recommended feeds.</div>
-              </li>
-              <li>
-                <span class="icon-check">&#10003;</span>
-                <div><strong>Offline Local Storage:</strong> Instant 1-click access to C:, D:, and E: drives with zero cloud lag or privacy leaks.</div>
-              </li>
-              <li>
-                <span class="icon-check">&#10003;</span>
-                <div><strong>Physical Wellbeing:</strong> Interactive 3D water bottle reminds you to hydrate at peak focus intervals.</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="features">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Dedicated Study Toolset</span>
-          <h2>10 Core Capabilities Built for Serious Studying</h2>
-          <p>
-            No other app combines strict exam security, physical drive organization, offline lecture streaming, 
-            and physical hydration tracking in a single privacy-first workstation.
-          </p>
-        </div>
-
-        <div class="features-3d-grid">
-          <!-- 1. Focus Lock & Exam Kiosk -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128274;</div>
-            <h3>Extended Focus Lock &amp; Exam Kiosk</h3>
-            <p>
-              Engage distraction-free fullscreen Kiosk mode (up to 1 hour free, 1–24 hours in Pro). 
-              Hides desktop icons, suppresses notification popups, and engages native LockHook to block gaming and social app interruptions.
-            </p>
-            <div style="margin-bottom:14px; border-radius:12px; overflow:hidden; border:1px solid var(--border-subtle);">
-              <img src="./assets/focus_lock_3d.jpg" alt="3D Focus Lock Kiosk" style="width:100%; height:150px; object-fit:cover; display:block;" />
-            </div>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>Lock Duration: 1h – 24h</span>
-                <span class="preview-tag">Strict Focus Mode</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; Desktop Icons Hidden &bull; Fullscreen Screen-Saver Priority</div>
-            </div>
-          </article>
-
-          <!-- 2. Physical Drive Explorer -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128193;</div>
-            <h3>Local Windows Drive Explorer (C:, D:, E:)</h3>
-            <p>
-              Browse your actual laptop disk volumes directly within PwnStay. Access local course folders, organize subject materials, 
-              and create files instantly with zero cloud lag and zero risk of external data leaks.
-            </p>
-            <div style="margin-bottom:14px; border-radius:12px; overflow:hidden; border:1px solid var(--border-subtle);">
-              <img src="./assets/drive_explorer_3d.jpg" alt="3D Local Drive Explorer" style="width:100%; height:150px; object-fit:cover; display:block;" />
-            </div>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>Direct Drive Access</span>
-                <span class="preview-tag">100% Local Privacy</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; Physical Disk Roots (C:/, D:/, E:/) &bull; Zero Server Uploads</div>
-            </div>
-          </article>
-
-          <!-- 3. Ad-Free YouTube Study Player -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#9654;&#65039;</div>
-            <h3>Distraction-Free YouTube Study Player</h3>
-            <p>
-              Stream educational playlists without recommended clickbait feeds, shorts, or comment distractions. 
-              Supports native background streaming, offline caching, and saved `.ytlink` files with thumbnail metadata.
-            </p>
-            <div style="margin-bottom:14px; border-radius:12px; overflow:hidden; border:1px solid var(--border-subtle);">
-              <img src="./assets/youtube_study_3d.jpg" alt="3D YouTube Study Player" style="width:100%; height:150px; object-fit:cover; display:block;" />
-            </div>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>Pure Lecture Stream</span>
-                <span class="preview-tag">Zero Algorithm Ads</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; Offline Lecture Downloads &bull; Clean Chapter Bookmarks</div>
-            </div>
-          </article>
-
-          <!-- 4. Realistic 3D Hydration Tracker -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128167;</div>
-            <h3>Realistic 3D Water Bottle &amp; Hydration</h3>
-            <p>
-              Mental clarity requires physical hydration. PwnStay simulates a 3D water bottle with live fluid dynamics, 
-              reminding students to drink water at intervals mapped to study intensity, preventing brain fatigue.
-            </p>
-            <div class="feature-ui-preview" style="text-align:center;">
-              <div class="real-bottle-wrap" style="transform:scale(0.85); margin:0 auto;">
-                <div class="real-bottle-cap"></div>
-                <div class="real-bottle-neck"></div>
-                <div class="real-bottle-vessel" style="height:70px; width:52px;">
-                  <div class="bottle-water-reservoir" style="height:68%;">
-                    <svg class="wave-svg-1" viewBox="0 0 360 24">
-                      <path d="M 0 12 C 8.2 12, 14.3 5, 22.5 5 C 30.7 5, 36.8 12, 45 12 C 53.2 12, 59.3 19, 67.5 19 C 75.7 19, 81.8 12, 90 12 C 98.2 12, 104.3 5, 112.5 5 C 120.7 5, 126.8 12, 135 12 C 143.2 12, 149.3 19, 157.5 19 C 165.7 19, 171.8 12, 180 12 C 188.2 12, 194.3 5, 202.5 5 C 210.7 5, 216.8 12, 225 12 C 233.2 12, 239.3 19, 247.5 19 C 255.7 19, 261.8 12, 270 12 C 278.2 12, 284.3 5, 292.5 5 C 300.7 5, 306.8 12, 315 12 C 323.2 12, 329.3 19, 337.5 19 C 345.7 19, 351.8 12, 360 12 V 24 H 0 Z"></path>
-                    </svg>
-                  </div>
-                </div>
-              </div>
-              <div class="preview-badge-row" style="margin-top:6px;">
-                <span>Daily Target: 2,500 ml</span>
-                <span class="preview-tag">Live 3D Physics</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; Ergonomic Posture Prompts &bull; Eye Strain Break Alerts</div>
-            </div>
-          </article>
-
-          <!-- 5. Digital Notes & Code Cards Studio -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128221;</div>
-            <h3>Notes Studio &amp; Multi-Lang Code Cards</h3>
-            <p>
-              Create Markdown lecture notes, formula sheets, and syntax-highlighted code cards for Python, C++, Java, JavaScript, and Rust. 
-              Export beautiful study PDFs with a single click.
-            </p>
-            <div class="feature-ui-preview">
-              <div style="background:#05070c; border:1px solid rgba(255,255,255,0.06); border-radius:8px; padding:10px; font-size:0.75rem; color:#34D399;">
-                <span style="color:#60A5FA;">def</span> <span style="color:#FCD34D;">binary_search</span>(arr, target):<br />
-                &nbsp;&nbsp;low, high = 0, len(arr) - 1<br />
-                &nbsp;&nbsp;<span style="color:#94A3B8;"># Instant Study Card Snippet</span>
-              </div>
-              <div class="preview-badge-row">
-                <span>Python &bull; C++ &bull; Java &bull; Web</span>
-                <span class="preview-tag">PDF Export</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- 6. Study Timetable & Conflict Alerts -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128197;</div>
-            <h3>Daily Timetable &amp; Routine Conflict Alerts</h3>
-            <p>
-              Build structured weekly routines, track exam target countdowns, and receive intelligent alerts when study schedules 
-              conflict with class timings or revision deadlines.
-            </p>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>Weekly Routine Grid</span>
-                <span class="preview-tag">Smart Collision Check</span>
-              </div>
-              <div class="preview-highlight-box">
-                &#9888;&#65039; <strong>Conflict Check:</strong> Automated warning when overlapping study blocks or target deadlines collide.
-              </div>
-            </div>
-          </article>
-
-          <!-- 7. Spaced Repetition Revision Bar -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128260;</div>
-            <h3>Spaced Repetition &amp; Active Revision Bar</h3>
-            <p>
-              The top Revision Active Bar tracks your subjects and queues them for review at scientifically calculated intervals, 
-              ensuring you revisit tough topics right before the forgetting curve takes effect.
-            </p>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>Memory Decay Retention</span>
-                <span class="preview-tag">Revision Queue</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; Active Bar Status &bull; Notion-Style Task Checklist Integration</div>
-            </div>
-          </article>
-
-          <!-- 8. Multi-Format Document Suite -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128065;&#65039;</div>
-            <h3>Built-in Multi-Format Document Suite</h3>
-            <p>
-              Full-screen PDF reader with night reading mode and split annotations, high-resolution Image Viewer, Image-to-PDF Wizard, 
-              audio player with waveform seek, and variable speed video player.
-            </p>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>PDF &bull; Media &bull; Wizard</span>
-                <span class="preview-tag">Zero Third-Party Apps</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; Full-Screen PDF Annotations &bull; In-App Image-to-PDF Converter</div>
-            </div>
-          </article>
-
-          <!-- 9. Deep Study Analytics & PDF Reports -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#128202;</div>
-            <h3>Deep Study Analytics &amp; PDF Report Suite</h3>
-            <p>
-              Track exact study hours per folder, PDF, and subject. Generate weekly focus heatmaps and download clean, 
-              verified PDF progress report cards for personal accountability or parent/mentor sharing.
-            </p>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>Subject Analytics &bull; Streaks</span>
-                <span class="preview-tag">Official Report Card</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; Downloadable Executive PDF Study Report with Date Metrics</div>
-            </div>
-          </article>
-
-          <!-- 10. Google Drive Cloud Auto-Backup -->
-          <article class="feature-3d-card">
-            <div class="card-top-icon">&#9729;&#65039;</div>
-            <h3>Google Drive Cloud Auto-Backup &amp; Sync</h3>
-            <p>
-              Keep your notes and progress safe. Automatic JSON archive synchronization to your own Google Drive storage, 
-              versioned restore, and cross-reinstall Pro persistence via Supabase.
-            </p>
-            <div class="feature-ui-preview">
-              <div class="preview-badge-row">
-                <span>Google Drive Synced</span>
-                <span class="preview-tag">End-to-End Safe</span>
-              </div>
-              <div class="preview-highlight-box">&#10003; User-Owned Cloud Vault &bull; Instant Restore After Reinstallation</div>
-            </div>
-          </article>
-        </div>
-
-        <!-- Compliance & Local-First Privacy Banner -->
-        <div class="compliance-banner">
-          <div class="compliance-icon">&#128737;&#65039;</div>
-          <div class="compliance-text">
-            <h4>Local-First Architecture: Your Hard Drives &amp; Documents Remain 100% Private</h4>
-            <p>
-              Unlike conventional web apps that upload your files to third-party cloud servers, PwnStay's file explorer functions 
-              <strong>entirely offline on your laptop/PC</strong>. We collect zero data from your local documents, PDFs, or directory tree. 
-              We do not track, monetize, or sell student study activity.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Student Pricing Section (₹20 Monthly & ₹228 Annual) -->
-    <section id="pricing" class="pricing-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Affordable Student Pricing</span>
-          <h2>Pocket-Friendly Plans Built for Every Student</h2>
-          <p>Get started with our free tier, or unlock the full unrestricted study suite with PwnStay Pro.</p>
         </div>
 
         <div class="pricing-grid">
-          <!-- Free Tier -->
+          <!-- Card 1: Free -->
           <div class="pricing-card">
-            <div class="plan-title">PwnStay Free</div>
-            <div class="plan-desc">Core study discipline &amp; local drive tools for students.</div>
-            <div class="plan-cost-wrap">
-              <span class="plan-amount">&#8377;0</span>
-              <span class="plan-period">/ forever</span>
-            </div>
-            <div class="plan-savings-pill">No payment method required</div>
-            <ul class="plan-features-list">
-              <li><span class="check-icon">&#10003;</span> Up to 20 Study Subject Folders</li>
-              <li><span class="check-icon">&#10003;</span> Up to 100 Files per Subject Folder</li>
-              <li><span class="check-icon">&#10003;</span> 10 YouTube Study Links &amp; 3 Playlists</li>
-              <li><span class="check-icon">&#10003;</span> Up to 60 Minutes Focus Lock per session</li>
-              <li><span class="check-icon">&#10003;</span> Local Physical Drive Explorer (C:, D:, E:)</li>
-              <li><span class="check-icon">&#10003;</span> Full-Screen PDF &amp; Media Viewers</li>
-            </ul>
-            <button class="btn-plan btn-plan-free trigger-coming-soon" data-platform="PwnStay Free Tier" type="button">Download Free</button>
-          </div>
-
-          <!-- Monthly Pro (₹20/month) -->
-          <div class="pricing-card">
-            <div class="plan-title">PwnStay Pro Monthly</div>
-            <div class="plan-desc">Maximum flexibility with micro-monthly subscription billing.</div>
-            <div class="plan-cost-wrap">
-              <span class="plan-amount">&#8377;20</span>
-              <span class="plan-period">/ month</span>
-            </div>
-            <div class="plan-savings-pill">Affordable student micro-pricing</div>
-            <ul class="plan-features-list">
-              <li><span class="check-icon">&#10003;</span> <strong>Unlimited</strong> Subject Folders &amp; Files</li>
-              <li><span class="check-icon">&#10003;</span> <strong>Extended 1–24 Hour</strong> Focus Lock</li>
-              <li><span class="check-icon">&#10003;</span> Desktop Icons Hiding &amp; Distraction Suppressor</li>
-              <li><span class="check-icon">&#10003;</span> Digital Notes Studio, Code Cards &amp; PDF Export</li>
-              <li><span class="check-icon">&#10003;</span> Deep Analytics Suite &amp; Downloadable PDF Reports</li>
-              <li><span class="check-icon">&#10003;</span> Google Drive Cloud Auto-Backup</li>
-            </ul>
-            <button class="btn-plan btn-plan-free trigger-coming-soon" data-platform="Monthly Subscription (&#8377;20/mo)" type="button">Select Monthly</button>
-          </div>
-
-          <!-- Annual Pro (₹228/year - 5% Discount) -->
-          <div class="pricing-card featured">
-            <div class="popular-badge">5% OFF &bull; Best Value</div>
-            <div class="plan-title">PwnStay Pro Annual</div>
-            <div class="plan-desc">Full year of uninterrupted focus for competitive exams.</div>
-            <div class="plan-cost-wrap">
-              <span class="plan-amount">&#8377;228</span>
-              <span class="plan-period">/ year</span>
-            </div>
-            <div class="plan-savings-pill">Just &#8377;19/month &bull; 5% Full-Year Discount Included</div>
-            <ul class="plan-features-list">
-              <li><span class="check-icon">&#10003;</span> <strong>Everything in Pro Monthly</strong></li>
-              <li><span class="check-icon">&#10003;</span> Cross-Reinstall License Persistence via Supabase</li>
-              <li><span class="check-icon">&#10003;</span> Priority Feature Updates &amp; Exam Lock Enhancements</li>
-              <li><span class="check-icon">&#10003;</span> Razorpay UPI, Debit/Credit Card, &amp; Netbanking</li>
-              <li><span class="check-icon">&#10003;</span> Direct Developer Email Support</li>
-            </ul>
-            <button class="btn-plan btn-plan-pro trigger-coming-soon" data-platform="Annual Pro Subscription (&#8377;228/yr)" type="button">Upgrade to Pro Annual</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Policies & Legal Hub Section -->
-    <section id="policies">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Compliance &amp; Consumer Trust</span>
-          <h2>Legal, Privacy &amp; Operational Policies</h2>
-          <p>Full transparency on user privacy, liability limitations, and subscription rules.</p>
-        </div>
-
-        <!-- Dynamic Policy Alert -->
-        <div class="policy-warning-card">
-          <div style="font-size:1.5rem;">&#9888;&#65039;</div>
-          <div>
-            <strong>Notice of Dynamic Policies &amp; Right to Amend</strong>
-            <p>
-              Please note: All policies outlined on this website — including the <strong>Privacy Policy</strong>, <strong>Terms &amp; Conditions</strong>, 
-              <strong>Refund &amp; Cancellation Policy</strong>, pricing tiers, and feature quotas — are subject to change, modification, or updates 
-              at any time without prior individual notice. Continued use of PwnStay following any update signifies your acceptance of the revised terms.
-            </p>
-          </div>
-        </div>
-
-        <!-- Interactive Legal Tabs -->
-        <div class="legal-hub-container">
-          <div class="legal-tab-buttons" role="tablist">
-            <button class="legal-tab-btn active" data-target="tab-privacy" type="button">Privacy Policy</button>
-            <button class="legal-tab-btn" data-target="tab-terms" type="button">Terms &amp; Conditions</button>
-            <button class="legal-tab-btn" data-target="tab-refund" type="button">Refund &amp; Cancellation</button>
-          </div>
-
-          <!-- Privacy Policy Tab Content -->
-          <div id="tab-privacy" class="legal-tab-content active">
-            <h3>Privacy Policy</h3>
-            <div class="legal-date-tag">Effective Date: November 27, 2026 &bull; Compliant with Google Play &amp; Razorpay Standards</div>
-            <p>
-              PwnStay ("we", "our", "us") values your privacy. PwnStay operates on a strict <strong>local-first architecture</strong>, 
-              ensuring that your study files, notes, and local files remain private to your personal device.
-            </p>
-            <h4>1. Minimal Data Collection &amp; Exact Purpose</h4>
-            <ul>
-              <li><strong>Subscription Identity:</strong> When activating PwnStay Pro, we collect your email address and payment/order identifiers via Razorpay and Supabase. This is strictly required to verify payment legitimacy and restore your Pro license across desktop reinstalls.</li>
-              <li><strong>Zero Local File Telemetry:</strong> Files, directories, PDFs, and images browsed in PwnStay's local Drive Explorer (C:, D:, E:) are read strictly in-memory on your machine. They are never transmitted, analyzed, or stored on our servers.</li>
-              <li><strong>Google Drive Cloud Backup:</strong> Cloud synchronization is strictly optional. If enabled, PwnStay interacts only with the designated backup folder authorized by you in your personal Google Drive account.</li>
-              <li><strong>Payment Security:</strong> All financial transactions are processed by Razorpay. PwnStay never collects, sees, or stores credit card numbers, CVVs, or UPI PINs.</li>
-            </ul>
-            <h4>2. Data Sharing</h4>
-            <p>We do not sell, rent, or trade personal data to third parties, advertisers, or data brokers under any circumstances.</p>
-            <h4>3. Policy Updates</h4>
-            <p>This policy may be amended at any time. Material changes will be updated on this page.</p>
-          </div>
-
-          <!-- Terms & Conditions Tab Content -->
-          <div id="tab-terms" class="legal-tab-content">
-            <h3>Terms &amp; Conditions</h3>
-            <div class="legal-date-tag">Effective Date: November 27, 2026 &bull; Dynamic &amp; Subject to Change</div>
-            <p>By downloading, installing, or subscribing to PwnStay, you accept and agree to the following terms:</p>
-            <h4>1. License Grant &amp; Restrictions</h4>
-            <ul>
-              <li>You are granted a revocable, non-exclusive, non-transferable license to use PwnStay for personal and academic purposes.</li>
-              <li>You agree not to decompile, reverse-engineer, circumvent subscription licensing, or resell PwnStay binaries.</li>
-            </ul>
-            <h4>2. Focus Lock &amp; Comprehensive Limitation of Liability</h4>
-            <ul>
-              <li><strong>Self-Discipline Tool:</strong> PwnStay's Focus Lock and Exam Kiosk are voluntary productivity aids. You acknowledge that it is your sole responsibility to save all unsaved work, projects, and documents before initiating a Focus Lock session.</li>
-              <li><strong>"As-Is" Provision:</strong> To the maximum extent permitted by applicable law, PwnStay is provided "as is" and "as available", without warranties of any kind.</li>
-              <li><strong>No Liability for Disruptions:</strong> In no event shall PwnStay, its developers, or affiliates be liable for any direct, indirect, incidental, or consequential damages, including loss of data, missed deadlines, third-party API outages (e.g., YouTube or Google Drive), or hardware malfunctions.</li>
-            </ul>
-            <h4>3. Right to Modify Terms &amp; Features</h4>
-            <p>We reserve the unconditional right to update features, subscription pricing, and terms at any time at our discretion without prior notice.</p>
-          </div>
-
-          <!-- Refund Policy Tab Content -->
-          <div id="tab-refund" class="legal-tab-content">
-            <h3>Refund &amp; Cancellation Policy</h3>
-            <div class="legal-date-tag">Effective Date: November 27, 2026 &bull; Razorpay &amp; App Store Aligned</div>
-            <p>PwnStay Pro delivers immediate digital access to advanced desktop productivity utilities. Please review our refund provisions:</p>
-            <h4>1. Eligibility for Refunds</h4>
-            <ul>
-              <li><strong>100% Accurate Transaction Proof Requirement:</strong> Any claim submitted with incorrect, forged, or unverified information will be automatically denied. 100% accurate, genuine payment proof (Razorpay Payment ID, date, and registered email) is strictly mandatory.</li>
-              <li><strong>Duplicate Transactions:</strong> In the event of an accidental double charge or billing error, 100% of the duplicate amount will be refunded immediately upon verification.</li>
-              <li><strong>Non-Activation or Technical Defect:</strong> If payment succeeds but your Pro subscription fails to activate and our support cannot resolve the issue within <strong>7 business days</strong>, you are entitled to a full refund.</li>
-              <li><strong>Change of Mind:</strong> Because digital features are instantly unlocked upon checkout, requests made after active consumption of Pro features are generally non-refundable unless required by applicable law.</li>
-            </ul>
-            <h4>2. Refund Initiation &amp; Processing Window</h4>
-            <ul>
-              <li>To request a refund, email <a href="mailto:pwnstudio@gmail.com" style="color:var(--accent-light);">pwnstudio@gmail.com</a> with your Razorpay Payment ID and registered email.</li>
-              <li>Approved refunds are routed back to the original payment source (UPI account or bank card) within <strong>5 to 7 business days</strong>.</li>
-            </ul>
-          </div>
-
-          <div class="direct-page-links">
-            <span>Direct Policy URLs for App Store / Razorpay Verification:</span>
-            <a href="privacy.html">Privacy Policy &rarr;</a>
-            <a href="terms.html">Terms &amp; Conditions &rarr;</a>
-            <a href="refund.html">Refund Policy &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Support & Direct Contact Section -->
-    <section id="contact" style="padding-top: 0;">
-      <div class="container">
-        <div class="cta-banner">
-          <h2>Ready to Ace Your Upcoming Exams?</h2>
-          <p>
-            PwnStay is preparing for public release on both the Google Play Store and Microsoft Store. 
-            Have a question, feedback, or need academic institution licensing? We're here to help.
-          </p>
-          <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:16px;">
-            <button class="store-badge-btn trigger-coming-soon" data-platform="Student Early Access" type="button" style="background:#090d14;">
-              <span style="font-size:1.1rem;">&#128640;</span>
-              <div class="badge-texts">
-                <span class="badge-small">PRE-REGISTER NOW</span>
-                <span class="badge-title">Join Student Beta</span>
+            <div>
+              <h3 class="pricing-plan-name">Free</h3>
+              <p class="pricing-plan-desc">बुनियादी अध्ययन दिनचर्या और आवश्यक फ़ोकस टूल्स के लिए।</p>
+              <div class="pricing-price">
+                <span>₹0</span>
+                <span class="pricing-period">/ हमेशा के लिए</span>
               </div>
-            </button>
-            <a href="mailto:pwnstudio@gmail.com" class="btn-hero-pricing" style="background:rgba(255,255,255,0.08);">
-              <span>Email Support: pwnstudio@gmail.com</span>
-            </a>
+
+              <ul class="pricing-features-list">
+                <li><span class="check-icon">&#10003;</span> Focus Lock (60 मिनट तक)</li>
+                <li><span class="check-icon">&#10003;</span> स्टडी फ़ाइल्स व्यूअर (सीमित)</li>
+                <li><span class="check-icon">&#10003;</span> टाइमटेबल और एग्ज़ाम काउंटडाउन</li>
+                <li><span class="check-icon">&#10003;</span> ध्यान-मुक्त यूट्यूब लेक्चर प्लेयर</li>
+                <li><span class="check-icon">&#10003;</span> दैनिक अध्ययन टाइमर</li>
+              </ul>
+            </div>
+
+            <a href="contact.html" class="btn-secondary">निःशुल्क इस्तेमाल करें</a>
+          </div>
+
+          <!-- Card 2: Pro Monthly -->
+          <div class="pricing-card popular">
+            <span class="popular-ribbon">पॉपुलर</span>
+            <div>
+              <h3 class="pricing-plan-name">Pro Monthly</h3>
+              <p class="pricing-plan-desc">गंभीर परीक्षाओं की तैयारी कर रहे विद्यार्थियों के लिए मासिक प्लान।</p>
+              <div class="pricing-price">
+                <span>₹49</span>
+                <span class="pricing-period">/ प्रति माह</span>
+              </div>
+
+              <ul class="pricing-features-list">
+                <li><span class="check-icon">&#10003;</span> Focus Lock (1 से 24 घंटे तक)</li>
+                <li><span class="check-icon">&#10003;</span> असीमित स्टडी फ़ोल्डर्स व PDF व्यूअर</li>
+                <li><span class="check-icon">&#10003;</span> नोट्स स्टूडियो और कोड कार्ड्स</li>
+                <li><span class="check-icon">&#10003;</span> नोट्स व फ़ॉर्मूला शीट का PDF एक्सपोर्ट</li>
+                <li><span class="check-icon">&#10003;</span> अध्ययन घंटों की विस्तृत PDF रिपोर्ट</li>
+                <li><span class="check-icon">&#10003;</span> सुरक्षित Google Drive ऑटो-बैकअप</li>
+              </ul>
+            </div>
+
+            <a href="contact.html?plan=monthly" class="btn-primary">Pro Monthly चुनें (₹49)</a>
+          </div>
+
+          <!-- Card 3: Pro Annual -->
+          <div class="pricing-card">
+            <div>
+              <h3 class="pricing-plan-name">Pro Annual</h3>
+              <p class="pricing-plan-desc">पूरे शैक्षणिक सत्र के लिए निर्बाध और सबसे किफ़ायती विकल्प।</p>
+              <div class="pricing-price">
+                <span>₹559</span>
+                <span class="pricing-period">/ प्रति वर्ष</span>
+              </div>
+              <span class="pricing-discount-badge">5% छूट शामिल</span>
+
+              <ul class="pricing-features-list">
+                <li><span class="check-icon">&#10003;</span> सारे Pro Monthly फ़ीचर्स शामिल</li>
+                <li><span class="check-icon">&#10003;</span> पूरे 365 दिनों की निर्बाध वैधता</li>
+                <li><span class="check-icon">&#10003;</span> 5% वार्षिक बचत</li>
+                <li><span class="check-icon">&#10003;</span> प्राथमिक ईमेल सपोर्ट</li>
+              </ul>
+            </div>
+
+            <a href="contact.html?plan=annual" class="btn-secondary">Pro Annual चुनें (₹559)</a>
+          </div>
+        </div>
+
+        <p class="pricing-guarantee-note">
+          सुरक्षित भुगतान Razorpay द्वारा संचालित &bull; डिजिटल सेवा होने के कारण सफल भुगतान के बाद Pro तुरंत एक्टिव हो जाता है।
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. FAQ (5 सवाल, छोटे जवाब) -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">अक्सर पूछे जाने वाले सवाल</h2>
+          <p class="section-desc">PwnStay के उपयोग और नीतियों से जुड़ी स्पष्ट जानकारी।</p>
+        </div>
+
+        <div class="faq-wrap">
+          <div class="faq-item">
+            <h3 class="faq-question">1. क्या ऐप फ़्री है?</h3>
+            <p class="faq-answer">
+              हाँ, PwnStay का बुनियादी वर्ज़न पूरी तरह मुफ़्त है, जिसमें 60 मिनट तक का Focus Lock, टाइमटेबल और लेक्चर प्लेयर शामिल हैं। केवल अतिरिक्त उन्नत टूल्स (जैसे 24 घंटे तक का लॉक, असीमित फ़ाइलें, कोड कार्ड्स और ड्राइव बैकअप) के लिए Pro प्लान लिया जाता है।
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">2. कौन से प्लेटफ़ॉर्म पर चलता है?</h3>
+            <p class="faq-answer">
+              PwnStay मुख्य रूप से Windows डेस्कटॉप/लैपटॉप और Android स्मार्टफ़ोन/टैबलेट पर काम करता है ताकि छात्र अपनी सुविधानुसार पढ़ाई कर सकें।
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">3. Focus Lock क्या है?</h3>
+            <p class="faq-answer">
+              Focus Lock एक वैकल्पिक अध्ययन टूल है। जब आप इसे चालू करते हैं, तो यह चुने गए समय के लिए ध्यान भटकाने वाले ऐप्स और सूचनाओं को शांत कर देता है ताकि आप पूरी एकाग्रता से सिर्फ़ अपनी किताबों और नोट्स पर ध्यान दे सकें।
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">4. मेरी फ़ाइलें और डेटा सुरक्षित हैं?</h3>
+            <p class="faq-answer">
+              हाँ, बिल्कुल। आपकी अध्ययन फ़ाइलें, किताबें और निजी नोट्स आपके कंप्यूटर या फ़ोन पर ही रहते हैं और किसी सर्वर पर अपलोड नहीं होते। केवल आपकी ईमेल और एक्टिव प्लान की जानकारी सुरक्षित रूप से Supabase पर रखी जाती है।
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">5. सब्सक्रिप्शन कैसे रद्द करें और रिफंड कैसे मिलेगा?</h3>
+            <p class="faq-answer">
+              आप कभी भी pwnstudioteam@gmail.com पर ईमेल भेजकर अपना सब्सक्रिप्शन रद्द कर सकते हैं। यदि किसी तकनीकी समस्या या डबल चार्जिंग की वजह से आपका Pro एक्टिव नहीं हुआ, तो आपकी शिकायत पर 5 से 7 कार्य-दिवसों में पूरा रिफंड उसी पेमेंट माध्यम में वापस भेज दिया जाता है।
+            </p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <div style="font-weight:700; color:#fff; margin-bottom:4px;">PwnStay &bull; Academic Focus &amp; Student Study Hub</div>
-        <div>&copy; 2026 PwnStay. All rights reserved. Policies and pricing subject to change without notice.</div>
+  <!-- 6. फ़ुटर -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="brand">
+            <div class="brand-icon-wrap">
+              <img src="./assets/pwnstay_logo.png" alt="PwnStay" />
+            </div>
+            <span>PwnStay</span>
+          </div>
+          <p>
+            PwnStay एक प्रोडक्ट है <strong>Pawan Dhiwar (PwnStudio)</strong> का। यह विद्यार्थियों को शांतिपूर्ण, एकाग्र और समयबद्ध अध्ययन वातावरण प्रदान करने के लिए बनाया गया डिजिटल एप्लिकेशन है।
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">नेविगेशन</h4>
+          <ul class="footer-links-list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">क़ानूनी नीतियाँ</h4>
+          <ul class="footer-links-list">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="refund.html">Refund &amp; Cancellation</a></li>
+            <li><a href="delivery.html">Delivery Policy</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-nav">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="refund.html">Refund Policy</a>
-        <a href="mailto:pwnstudio@gmail.com">Contact</a>
+
+      <div class="footer-bottom">
+        <div class="footer-contact-info">
+          <span>📧 <strong>ईमेल:</strong> <a href="mailto:pwnstudioteam@gmail.com">pwnstudioteam@gmail.com</a></span> &bull; 
+          <span>📍 <strong>पता:</strong> भिलाई, छत्तीसगढ़ - 490020, भारत</span>
+        </div>
+        <div>
+          &copy; 2026 PwnStay. All rights reserved.
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Coming Soon Modal for Google Play & Microsoft Store -->
-  <div id="comingSoonModal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal-card">
-      <div class="modal-badge-pill">Store Certification in Progress</div>
-      <h3 id="modalTitle">Launching Soon!</h3>
-      <p id="modalDescription">
-        PwnStay is currently undergoing certification and review for the <strong>Google Play Store</strong> and <strong>Microsoft Store</strong>.
-        Public download links and pre-registration will be activated immediately upon approval.
-      </p>
-      <div style="background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); border-radius:12px; padding:12px; margin-bottom:20px; font-size:0.85rem; color:var(--text-secondary);">
-        Need early student access or APK/EXE testing builds? Contact: <br />
-        <a href="mailto:pwnstudio@gmail.com" style="color:var(--accent-light); font-weight:600;">pwnstudio@gmail.com</a>
-      </div>
-      <button id="closeModalBtn" class="modal-close-btn" type="button">Got It &bull; Continue Exploring</button>
-    </div>
-  </div>
-
-  <script>
-    // Tab Switching
-    const tabButtons = document.querySelectorAll('.legal-tab-btn');
-    const tabContents = document.querySelectorAll('.legal-tab-content');
-
-    tabButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        tabButtons.forEach(b => b.classList.remove('active'));
-        tabContents.forEach(c => c.classList.remove('active'));
-        btn.classList.add('active');
-        const target = document.getElementById(btn.dataset.target);
-        if (target) target.classList.add('active');
-      });
-    });
-
-    // Coming Soon Modal Handlers
-    const modal = document.getElementById('comingSoonModal');
-    const modalTitle = document.getElementById('modalTitle');
-    const modalDesc = document.getElementById('modalDescription');
-    const closeModalBtn = document.getElementById('closeModalBtn');
-    const triggers = document.querySelectorAll('.trigger-coming-soon');
-
-    triggers.forEach(trigger => {
-      trigger.addEventListener('click', () => {
-        const platform = trigger.dataset.platform || 'Store';
-        modalTitle.textContent = `${platform} — Coming Soon!`;
-        modalDesc.innerHTML = `PwnStay v1.0.0 is currently under certification on <strong>${platform}</strong>. Official downloads and automatic updates will be live shortly for all students. Stay tuned!`;
-        modal.classList.add('open');
-        modal.setAttribute('aria-hidden', 'false');
-      });
-    });
-
-    closeModalBtn.addEventListener('click', () => {
-      modal.classList.remove('open');
-      modal.setAttribute('aria-hidden', 'true');
-    });
-
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) {
-        modal.classList.remove('open');
-        modal.setAttribute('aria-hidden', 'true');
-      }
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal.classList.contains('open')) {
-        modal.classList.remove('open');
-        modal.setAttribute('aria-hidden', 'true');
-      }
-    });
-
-    // Live Ticking Clock (Hours, Minutes, Seconds, Milliseconds)
-    let totalSecondsRemaining = 4 * 3600 + 15 * 60 + 30; // 04:15:30
-    let startTimestamp = Date.now();
-
-    function updateStudyClock() {
-      const elapsed = Math.floor((Date.now() - startTimestamp) / 1000);
-      const remaining = Math.max(0, totalSecondsRemaining - elapsed);
-      const hrs = Math.floor(remaining / 3600);
-      const mins = Math.floor((remaining % 3600) / 60);
-      const secs = remaining % 60;
-      const ms = Math.floor((Date.now() % 1000) / 10);
-
-      const pad = (n) => n.toString().padStart(2, '0');
-
-      const hrsEl = document.getElementById('clockHours');
-      const minsEl = document.getElementById('clockMinutes');
-      const secsEl = document.getElementById('clockSeconds');
-      const msEl = document.getElementById('clockMillis');
-      const headerClock = document.getElementById('headerClockCountdown');
-
-      if (hrsEl) hrsEl.textContent = pad(hrs);
-      if (minsEl) minsEl.textContent = pad(mins);
-      if (secsEl) secsEl.textContent = pad(secs);
-      if (msEl) msEl.textContent = pad(ms);
-      if (headerClock) headerClock.textContent = `${pad(hrs)}:${pad(mins)}:${pad(secs)}`;
-
-      requestAnimationFrame(updateStudyClock);
-    }
-    requestAnimationFrame(updateStudyClock);
-
-    // Interactive 3D Padlock & Live Transformation Toggle
-    const toggleLockBtn = document.getElementById('toggleLockBtn');
-    const padlock = document.getElementById('interactivePadlock');
-    const lockText = document.getElementById('lockStateText');
-    const kioskStatusText = document.getElementById('kioskStatusText');
-    const appTiles = document.querySelectorAll('.app-lock-tile');
-    const materialCards = document.querySelectorAll('.material-open-card');
-    let isLocked = true;
-
-    if (toggleLockBtn && padlock) {
-      toggleLockBtn.addEventListener('click', () => {
-        isLocked = !isLocked;
-        if (isLocked) {
-          padlock.classList.add('is-locked');
-          lockText.textContent = 'KIOSK LOCKED';
-          lockText.style.color = 'var(--accent-light)';
-          if (kioskStatusText) {
-            kioskStatusText.textContent = 'HARDWARE-LEVEL EXAM KIOSK • LIVE FOCUS ACTIVE';
-            kioskStatusText.style.color = '#34D399';
-          }
-          toggleLockBtn.innerHTML = '<span>🔒 Lock Engaged &bull; Click to Toggle Break Simulation</span>';
-          
-          appTiles.forEach(tile => {
-            tile.classList.add('locked');
-            const stamp = tile.querySelector('.lock-stamp');
-            if (stamp) {
-              stamp.textContent = '🔒 BLOCKED';
-              stamp.style.color = '#FCA5A5';
-            }
-          });
-
-          materialCards.forEach(card => {
-            card.classList.add('active');
-          });
-        } else {
-          padlock.classList.remove('is-locked');
-          lockText.textContent = 'UNLOCKED (BREAK)';
-          lockText.style.color = '#F59E0B';
-          if (kioskStatusText) {
-            kioskStatusText.textContent = 'STUDY BREAK SIMULATION • RE-ENGAGE LOCK TO RESUME';
-            kioskStatusText.style.color = '#F59E0B';
-          }
-          toggleLockBtn.innerHTML = '<span>🔓 Break Active &bull; Click to Re-Engage Exam Lock</span>';
-
-          appTiles.forEach(tile => {
-            tile.classList.remove('locked');
-            const stamp = tile.querySelector('.lock-stamp');
-            if (stamp) {
-              stamp.textContent = '⚠️ UNLOCKED';
-              stamp.style.color = '#F59E0B';
-            }
-          });
-
-          materialCards.forEach(card => {
-            card.classList.remove('active');
-          });
-        }
-      });
-    }
-
-    // Scroll-Triggered Padlock Engagement
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && padlock) {
-          padlock.classList.add('is-locked');
-          if (lockText) lockText.textContent = 'KIOSK LOCKED';
-        }
-      });
-    }, { threshold: 0.35 });
-
-    const lockSection = document.getElementById('lock-experience');
-    if (lockSection) observer.observe(lockSection);
-  </script>
 </body>
 </html>
