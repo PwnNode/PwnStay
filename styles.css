@@ -361,15 +361,21 @@ img {
   background: #090D15;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  padding: 16px;
   overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 
 .feature-media-preview img {
-  border-radius: var(--radius-sm);
   width: 100%;
-  height: 200px;
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-media-preview img {
+  transform: scale(1.02);
 }
 
 .feature-mini-mockup {
