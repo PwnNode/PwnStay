@@ -153,8 +153,7 @@ PwnStay/
 
 - **Entity:** PwnStay (PwnStudio — Proprietor: Pawan Kumar)
 - **Email:** [pwnstudioteam@gmail.com](mailto:pwnstudioteam@gmail.com)
-- **Phone:** `+91 83193 65164` *(Mon – Sat, 10:00 AM – 6:00 PM IST)*
-- **Address:** Sarkanda, Bilaspur, Bilaspur District, Chhattisgarh - 495006, India
+- **Address:** India
 
 ---
 
