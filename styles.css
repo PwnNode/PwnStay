@@ -1826,6 +1826,37 @@ body.theme-classic .feature-card-title {
     order: 0;
     max-width: 520px;
     margin: 0 auto;
+    padding-top: 16px;
+  }
+  .bubble-glass-plate {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+  }
+  .bubble-cap {
+    top: 0px;
+    left: 8%;
+  }
+  .bubble-pdf {
+    top: -10px;
+    left: 50%;
+  }
+  .bubble-video {
+    top: 0px;
+    right: 8%;
+  }
+  .bubble-emoji {
+    font-size: 1.05rem;
+  }
+  .bubble-pdf-box {
+    padding: 2px 5px;
+    font-size: 0.56rem;
+    border-radius: 4px;
+  }
+  .bubble-play-icon {
+    width: 20px;
+    height: 20px;
+    font-size: 0.56rem;
   }
   .nav-pills {
     display: none;
@@ -1874,6 +1905,14 @@ body.theme-classic .feature-card-title {
 @media (max-width: 640px) {
   .hero-section {
     padding: 25px 0 40px;
+  }
+  .bubble-glass-plate {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+  .bubble-pdf {
+    top: -6px;
   }
   .hero-headline {
     font-size: 1.95rem;
