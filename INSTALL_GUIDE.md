@@ -33,6 +33,6 @@ The `PwnStay-Setup-1.0.0.exe` installer returns standard NSIS / Windows exit cod
 
 ## Support & Links
 
-- **GitHub Releases:** [https://github.com/pawandhiwar/PwnStay/releases](https://github.com/pawandhiwar/PwnStay/releases)
-- **Official Website:** [https://pawandhiwar.github.io/PwnStay/](https://pawandhiwar.github.io/PwnStay/)
+- **GitHub Releases:** [https://github.com/PwnNode/PwnStay/releases](https://github.com/PwnNode/PwnStay/releases)
+- **Official Website:** [https://pwnnode.github.io/PwnStay/](https://pwnnode.github.io/PwnStay/)
 - **Contact:** `pawandhiwar7@gmail.com`

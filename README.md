@@ -7,10 +7,10 @@
   </p>
 
   <p>
-    <a href="https://pawandhiwar.github.io/PwnStay/">
+    <a href="https://pwnnode.github.io/PwnStay/">
       <img src="https://img.shields.io/badge/Website-Live-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website" />
     </a>
-    <a href="https://github.com/pawandhiwar/PwnStay/releases">
+    <a href="https://github.com/PwnNode/PwnStay/releases">
       <img src="https://img.shields.io/badge/Releases-v1.0.0-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-0F172A?style=for-the-badge&logo=windows&logoColor=white" alt="Platforms" />
@@ -18,17 +18,17 @@
   </p>
 
   <p>
-    <a href="https://github.com/pawandhiwar/PwnStay/releases">
+    <a href="https://github.com/PwnNode/PwnStay/releases">
       <img src="https://img.shields.io/badge/Microsoft_Store-Windows_App-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Get it on Microsoft Store" />
     </a>
     &nbsp;
-    <a href="https://github.com/pawandhiwar/PwnStay/releases">
+    <a href="https://github.com/PwnNode/PwnStay/releases">
       <img src="https://img.shields.io/badge/Google_Play-Android_App-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
     </a>
   </p>
 
   <p>
-    <a href="https://pawandhiwar.github.io/PwnStay/">Live Website</a> •
+    <a href="https://pwnnode.github.io/PwnStay/">Live Website</a> •
     <a href="#-screenshots">Screenshots</a> •
     <a href="#-key-features">Features</a> •
     <a href="#-download--installation">Download</a> •
@@ -96,9 +96,9 @@
 
 ## 📦 Download & Installation
 
-- **Windows Desktop (`x64`):** Download the latest installer from [**GitHub Releases**](https://github.com/pawandhiwar/PwnStay/releases) (`PwnStay-Setup-1.0.0.exe`).
+- **Windows Desktop (`x64`):** Download the latest installer from [**GitHub Releases**](https://github.com/PwnNode/PwnStay/releases) (`PwnStay-Setup-1.0.0.exe`).
 - **Microsoft Store & Google Play Store:** Store listings are being rolled out; links will be updated directly on the badges above once live.
-- **Official Website:** [https://pawandhiwar.github.io/PwnStay/](https://pawandhiwar.github.io/PwnStay/)
+- **Official Website:** [https://pwnnode.github.io/PwnStay/](https://pwnnode.github.io/PwnStay/)
 
 ---
 
@@ -139,13 +139,13 @@ PwnStay/
 
 ## 🌐 Live Website & Legal Pages
 
-- **Home:** [https://pawandhiwar.github.io/PwnStay/](https://pawandhiwar.github.io/PwnStay/)
-- **About Us:** [https://pawandhiwar.github.io/PwnStay/about.html](https://pawandhiwar.github.io/PwnStay/about.html)
-- **Contact & Support:** [https://pawandhiwar.github.io/PwnStay/contact.html](https://pawandhiwar.github.io/PwnStay/contact.html)
-- **Privacy Policy:** [https://pawandhiwar.github.io/PwnStay/privacy.html](https://pawandhiwar.github.io/PwnStay/privacy.html)
-- **Terms & Conditions:** [https://pawandhiwar.github.io/PwnStay/terms.html](https://pawandhiwar.github.io/PwnStay/terms.html)
-- **Refund Policy:** [https://pawandhiwar.github.io/PwnStay/refund.html](https://pawandhiwar.github.io/PwnStay/refund.html)
-- **Delivery Policy:** [https://pawandhiwar.github.io/PwnStay/delivery.html](https://pawandhiwar.github.io/PwnStay/delivery.html)
+- **Home:** [https://pwnnode.github.io/PwnStay/](https://pwnnode.github.io/PwnStay/)
+- **About Us:** [https://pwnnode.github.io/PwnStay/about.html](https://pwnnode.github.io/PwnStay/about.html)
+- **Contact & Support:** [https://pwnnode.github.io/PwnStay/contact.html](https://pwnnode.github.io/PwnStay/contact.html)
+- **Privacy Policy:** [https://pwnnode.github.io/PwnStay/privacy.html](https://pwnnode.github.io/PwnStay/privacy.html)
+- **Terms & Conditions:** [https://pwnnode.github.io/PwnStay/terms.html](https://pwnnode.github.io/PwnStay/terms.html)
+- **Refund Policy:** [https://pwnnode.github.io/PwnStay/refund.html](https://pwnnode.github.io/PwnStay/refund.html)
+- **Delivery Policy:** [https://pwnnode.github.io/PwnStay/delivery.html](https://pwnnode.github.io/PwnStay/delivery.html)
 
 ---
 
