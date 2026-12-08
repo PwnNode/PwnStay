@@ -40,7 +40,7 @@
 
 ## ✨ Overview
 
-**PwnStay** (by **PwnStudio**) is a calm, focused, offline-first study workstation designed for students preparing for competitive exams and daily academic goals. It unifies your study folders, PDFs, schedules, focus lock, reminders, and detailed time-tracking reports into one distraction-free environment.
+**PwnStay** (by **PwnNode**) is a calm, focused, offline-first study workstation designed for students preparing for competitive exams and daily academic goals. It unifies your study folders, PDFs, schedules, focus lock, reminders, and detailed time-tracking reports into one distraction-free environment.
 
 ---
 
@@ -122,7 +122,7 @@ PwnStay/
 ├── docs/
 │   └── screenshots/           # Official PwnStay application screenshots
 ├── index.html                 # Main landing page (GitHub Pages)
-├── about.html                 # About PwnStay & PwnStudio
+├── about.html                 # About PwnStay & PwnNode
 ├── contact.html               # Support & business contact details
 ├── privacy.html               # Privacy Policy
 ├── terms.html                 # Terms & Conditions
@@ -151,12 +151,12 @@ PwnStay/
 
 ## 📞 Support & Contact
 
-- **Entity:** PwnStay (PwnStudio — Proprietor: Pawan Kumar)
+- **Entity:** PwnStay (PwnNode — Proprietor: Pawan Kumar)
 - **Email:** [pwnstudioteam@gmail.com](mailto:pwnstudioteam@gmail.com)
 - **Address:** India
 
 ---
 
 <div align="center">
-  <sub>&copy; 2026 PwnStay &bull; PwnStudio. All rights reserved.</sub>
+  <sub>&copy; 2026 PwnStay &bull; PwnNode. All rights reserved.</sub>
 </div>
